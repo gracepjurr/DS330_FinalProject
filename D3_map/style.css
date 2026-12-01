@@ -1,0 +1,13 @@
+/* set the size of the map*/
+#map {
+  height: 400px;
+  width: 600px;
+  position: relative;
+}
+
+/* set parameters for short answer questions */
+#short-answers {
+  width: 300px;
+  height: 100px;
+  margin-bottom: 10px;
+}
