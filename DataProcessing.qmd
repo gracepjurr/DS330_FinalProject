@@ -12,6 +12,7 @@ editor: visual
 #| include: false
 
 library(tidymodels)
+library(janitor)
 library(readxl)
 library(readr)
 ```
@@ -27,14 +28,25 @@ sharkData <- read_excel("incidentData.xlsx")
 
 ## Wrangling Data
 
-
 ```{r}
 head(sharkData)
 ```
-
-## Export Data as CSV (or excel whichever works)
 ```{r}
- # read data as csv
-write_csv()
+sharkData <- sharkData |>
+  rename_with(~ gsub(".", "_", .x, fixed = TRUE)) |>
+  rename(
+    Provoked_Status = `Provoked/unprovoked`,
+    Num_sharks      = No_sharks
+  )
+
+head(sharkData)
 ```
 
+
+## Export Data as CSV (or excel whichever works)
+
+```{r}
+ # read data as csv
+write_csv(sharkData, "sharkData.csv")
+
+```
