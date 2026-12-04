@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="./style.css" />
     
     <!-- we need this javascript to read the CSV file -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/3.5.5/d3.min.js"></script>
+    <script src="https://d3js.org/d3.v6.min.js"></script>
     
     <!-- These two files let us use the leaflet package to create maps. -->
     <!-- The includes MUST come in this order, according to the docs -->
@@ -21,12 +21,57 @@
   </head>
   <body>
     <h3>Leaflet Mapping Demo</h3>
-    <div id="map"></div>
+    <div></div>
     <!-- Typically, one includes JS files in the head and not the body. However, here we
     do it in this order because the div containing the map must exist before the leaflet API
     can add things to the map -->
 
 
+    <div class="visualization-container">
+
+    <div class="filter-panel">
+
+        <h2>Filter Incidents</h2>
+
+        <label for="sharkFilter">Shark Type</label>
+        <select id="sharkFilter">
+            <option value="all">All Sharks</option>
+        </select>
+
+        <label for="attackFilter">Attack Type</label>
+        <select id="attackFilter">
+            <option value="all">All Attack Types</option>
+        </select>
+
+        <label for="genderFilter">Victim Gender</label>
+        <select id="genderFilter">
+            <option value="all">All Genders</option>
+        </select>
+
+        <label for="activityFilter">Victim Activity</label>
+        <select id="activityFilter">
+            <option value="all">All Activities</option>
+        </select>
+
+        <label for="injuryFilter">Victim Injury</label>
+        <select id="injuryFilter">
+            <option value="all">All Injuries</option>
+        </select>
+
+        <label for="yearFilter">Incident Year</label>
+        <select id="yearFilter">
+            <option value="all">All Years</option>
+        </select>
+
+        <button id="resetFilters">Reset Filters</button>
+
+        <p id="incidentCount"></p>
+
+    </div>
+
+    <div id="map"></div>
+
+</div>
     <script src="./interaction.js"></script>
   </body>
 </html>
