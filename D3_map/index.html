@@ -63,7 +63,16 @@
             <option value="all">All Years</option>
         </select>
 
-        <button id="resetFilters">Reset Filters</button>
+        <label for="colorBy">Color Incidents By</label>
+        <select id="colorBy">
+            <option value="Victim_injury">Victim Injury</option>
+            <option value="Shark_common_name">Shark Species</option>
+            <option value="Provoked_Status">Provoked / Unprovoked</option>
+            <option value="Victim_gender">Victim Gender</option>
+            <option value="Victim_activity">Victim Activity</option>
+        </select>
+
+        <button id="resetFilters" type="button">Reset Filters and Colors</button>
 
         <p id="incidentCount"></p>
 
