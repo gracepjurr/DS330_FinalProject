@@ -7,45 +7,85 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
 
 L.control.scale({imperial: true, metric: true}).addTo(map);
 
-// Create a legend in the bottom-right corner
+var colorSelect = document.getElementById("colorBy");
+var colorPalette = [
+    {color: "#2874a6", icon: blueIcon},
+    {color: "#ad7917", icon: goldIcon},
+    {color: "#c0392b", icon: redIcon},
+    {color: "#398439", icon: greenIcon},
+    {color: "#d2691e", icon: orangeIcon},
+    {color: "#7651a3", icon: violetIcon},
+    {color: "#222", icon: blackIcon}
+];
+var unknownStyle = {color: "#777", icon: greyIcon};
+var otherStyle = {color: "#b39900", icon: yellowIcon};
+var injuryColors = new Map([
+    ["fatal", colorPalette[6]],
+    ["injured", colorPalette[2]],
+    ["uninjured", colorPalette[3]],
+    ["unknown", unknownStyle]
+]);
+
 var legend = L.control({position: "bottomright"});
-
-legend.onAdd = function(map) {
-    var div = L.DomUtil.create("div", "map-legend");
-
-    div.innerHTML =
-        "<h4>Victim Injury</h4>" +
-        '<div><span style="background: black"></span> Fatal</div>' +
-        '<div><span style="background: red"></span> Injured</div>' +
-        '<div><span style="background: green"></span> Uninjured</div>' +
-        '<div><span style="background: grey"></span> Unknown</div>';
-
-    return div;
+legend.onAdd = function() {
+    var container = L.DomUtil.create("div", "map-legend");
+    L.DomEvent.disableScrollPropagation(container);
+    L.DomEvent.disableClickPropagation(container);
+    return container;
 };
-
 legend.addTo(map);
 
-// Set up initial marker for the center of Penn State University (this marker will remain green)
-//var marker = L.marker([40.798214, -77.859909], {icon: greenIcon});
-//marker.addTo(map);
-
-// Add a popup to the marker (this will remain the same for the center of Penn State University)
-//marker.bindPopup('A popup appears when you click the marker'); 
-
-// Define a function to determine the color of the marker based on the injury type of the victim.
-function InjuryColor(Victim_injury) {
-
-    var injury = (Victim_injury || "").trim().toLowerCase();
-
-    if (injury === "fatal") {
-        return blackIcon;
-    } else if (injury === "uninjured") {
-        return greenIcon;
-    } else if (injury === "injured" || injury === "injury") {
-        return redIcon;
-    } else { // for missing or unknown injury types, use grey
-        return greyIcon;
+function getColorCategory(incident, column) {
+    var value = (incident[column] || "").trim().toLowerCase();
+    if (value === "" || value === "na" || value === "unknown") {
+        return "unknown";
     }
+    if (column === "Victim_injury" && value === "injury") {
+        return "injured";
+    }
+    return value;
+}
+
+function getCategoryColors(column) {
+    if (column === "Victim_injury") {
+        return injuryColors;
+    }
+
+    // Use the full dataset so filtering never changes a category's color.
+    var counts = new Map();
+    sharkData.forEach(function(incident) {
+        var category = getColorCategory(incident, column);
+        counts.set(category, (counts.get(category) || 0) + 1);
+    });
+    counts.delete("unknown");
+
+    var categories = [...counts.keys()].sort(function(a, b) {
+        return counts.get(b) - counts.get(a) || a.localeCompare(b);
+    });
+    var colors = new Map();
+    categories.slice(0, colorPalette.length).forEach(function(category, index) {
+        colors.set(category, colorPalette[index]);
+    });
+    if (categories.length > colorPalette.length) {
+        colors.set("Other", otherStyle);
+    }
+    colors.set("unknown", unknownStyle);
+    return colors;
+}
+
+function updateLegend(colors) {
+    var container = legend.getContainer();
+    var heading = document.createElement("h4");
+    heading.textContent = colorSelect.options[colorSelect.selectedIndex].text;
+    container.replaceChildren(heading);
+
+    colors.forEach(function(style, category) {
+        var row = document.createElement("div");
+        var swatch = document.createElement("span");
+        swatch.style.backgroundColor = style.color;
+        row.append(swatch, category.charAt(0).toUpperCase() + category.slice(1));
+        container.appendChild(row);
+    });
 }
 
 // Store the complete CSV dataset
@@ -91,6 +131,10 @@ function displayMarkers(data) {
     // Remove previously displayed markers
     markerLayer.clearLayers();
 
+    var colorColumn = colorSelect.value;
+    var colors = getCategoryColors(colorColumn);
+    updateLegend(colors);
+
     var count = 0;
 
     for (var j = 0; j < data.length; j++) {
@@ -115,16 +159,22 @@ function displayMarkers(data) {
             "<br>Victim Gender: " + data[j].Victim_gender +
             "<br>Victim Injury: " + data[j].Victim_injury;
 
+        var category = getColorCategory(data[j], colorColumn);
+        var style = colors.get(category) || colors.get("Other") || unknownStyle;
         var marker = L.marker(
             [latitude, longitude],
-            {icon: InjuryColor(data[j].Victim_injury)}
+            {icon: style.icon}
         );
 
         // Add marker to the marker layer
         marker.addTo(markerLayer);
 
         // Add popup information
-        marker.bindPopup(content);
+        var popup = document.createElement("div");
+        popup.className = "incident-popup";
+        popup.style.borderColor = style.color;
+        popup.innerHTML = content;
+        marker.bindPopup(popup);
 
         count++;
     }
@@ -171,7 +221,6 @@ function applyFilters() {
     // Redraw the map using only matching incidents
     displayMarkers(filteredData);
 }
-// Load the CSV data and create markers for each reported crime
 // Load the CSV data
 d3.csv("sharkData.csv").then(function(data) {
 
@@ -186,8 +235,7 @@ d3.csv("sharkData.csv").then(function(data) {
     populateFilter("injuryFilter", "Victim_injury");
     populateFilter("yearFilter", "Incident_year");
 
-    // Initially display all incidents
-    displayMarkers(sharkData);
+    applyFilters();
 
 }).catch(function(error) {
     console.error("Error loading shark data:", error);
@@ -200,3 +248,12 @@ document.getElementById("genderFilter").addEventListener("change", applyFilters)
 document.getElementById("activityFilter").addEventListener("change", applyFilters);
 document.getElementById("injuryFilter").addEventListener("change", applyFilters);
 document.getElementById("yearFilter").addEventListener("change", applyFilters);
+
+colorSelect.addEventListener("change", applyFilters);
+
+document.getElementById("resetFilters").addEventListener("click", function() {
+    document.querySelectorAll(".filter-panel select").forEach(function(select) {
+        select.selectedIndex = 0;
+    });
+    applyFilters();
+});
