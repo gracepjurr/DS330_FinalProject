@@ -26,11 +26,13 @@ library(readr)
 sharkData <- read_excel("incidentData.xlsx")
 ```
 
-## Wrangling Data
+## Clean Data
 
 ```{r}
+# Check count for sorting later
 head(sharkData)
 ```
+
 ```{r}
 sharkData <- sharkData |>
   rename_with(~ gsub(".", "_", .x, fixed = TRUE)) |>
@@ -39,8 +41,62 @@ sharkData <- sharkData |>
     Num_sharks      = No_sharks
   )
 
+sharkData |> 
+  count(Shark_common_name, sort = TRUE)
 head(sharkData)
 ```
+
+```{r}
+
+sharkData <- sharkData|>
+  filter_out(Shark_common_name == "whaler shark or tiger shark")|> # remove misc
+  mutate(Victim_injury = str_to_lower(Victim_injury))|> # fix Victim Injuries
+  mutate(Victim_injury = if_else(
+    Victim_injury == "injury", "injured",
+    Victim_injury  # Keeps all other values unchanged
+  ))|>
+  mutate(Victim_activity= str_to_lower(Victim_activity))|>
+  mutate(Victim_activity = case_when(
+    grepl("padd", Victim_activity) ~ "paddling",
+    grepl("boarding", Victim_activity) ~ "boarding",
+    grepl("snorkel", Victim_activity) ~ "snorkeling",
+    grepl("scuba", Victim_activity) ~ "scuba",
+    grepl("diving", Victim_activity) ~ "diving",
+    grepl("wind|wing", Victim_activity) ~ "windsurfing",
+    grepl("swim", Victim_activity) ~ "swimming",
+    grepl("float", Victim_activity) ~ "floating",
+    grepl("boat", Victim_activity) ~ "boating",
+    grepl("stand|wading", Victim_activity) ~ "wading",
+    .default = Victim_activity
+  ))
+
+head(sharkData)
+```
+
+## Injury Location Data
+```{r}
+injury_location <- sharkData |>
+  mutate(Injury_location = str_to_lower(Injury_location)) |>
+  select(Injury_location) |>
+  separate_longer_delim(Injury_location, delim = ",|\\band\\b|/") |>
+  mutate(
+    Injury_location = str_trim(Injury_location),
+    Injury_location = case_when(
+      grepl("recover|other", Injury_location) ~ "none",
+      grepl("legs|leg", Injury_location) ~ "leg",
+      grepl("foot", Injury_location) ~ "foot",
+      grepl("knee", Injury_location) ~ "knee",
+      grepl("arms|arm", Injury_location) ~ "arm",
+      TRUE ~ Injury_location
+    )
+  ) |>
+  filter(!is.na(Injury_location), Injury_location != "none") |>
+  count(Injury_location, name = "count", sort = TRUE)
+
+injury_location
+
+```
+
 
 
 ## Export Data as CSV (or excel whichever works)
