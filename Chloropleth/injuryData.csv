@@ -1,0 +1,1164 @@
+UIN,Injury_location,Injury_severity,Victim_injury,Victim_gender,Victim_activity,Provoked_Status,Provocative_act,Shark_common_name,Incident_year,Incident_month,Num_sharks
+1,torso,major lacerations,fatal,female,swimming,unprovoked,NA,white shark,1791,1,NA
+3,arm,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1807,1,1
+3,hand,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1807,1,1
+4,leg,major lacerations,fatal,male,swimming,provoked,NA,NA,1820,1,1
+5,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1825,1,1
+6,arm,major lacerations,injured,female,swimming,unprovoked,NA,white shark,1830,1,1
+7,leg,minor lacerations,injured,male,swimming,provoked,NA,bull shark,1832,1,NA
+8,leg,major lacerations,injured,female,fishing,provoked,enticed shark,white shark,1832,6,1
+12,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1837,1,1
+13,leg,major lacerations,fatal,male,swimming,provoked,NA,white shark,1839,8,1
+14,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1840,12,1
+15,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1841,4,1
+16,foot,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1847,3,NA
+17,thigh,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1847,11,1
+17,calf,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1847,11,1
+19,leg,other: teeth marks,injured,male,swimming,unprovoked,NA,white shark,1849,12,1
+20,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1849,12,1
+23,leg,minor lacerations,injured,male,swimming,provoked,NA,wobbegong,1853,11,1
+24,leg,major lacerations,injured,female,swimming,unprovoked,NA,bull shark,1855,1,1
+26,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1855,7,1
+27,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1855,11,1
+28,thigh,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1856,2,1
+28,foot,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1856,2,1
+30,calf,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1858,3,1
+31,arm,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1860,1,NA
+32,arm,minor lacerations,injured,male,swimming,unprovoked,NA,wobbegong,1861,1,1
+32,hand,minor lacerations,injured,male,swimming,unprovoked,NA,wobbegong,1861,1,1
+33,leg,abrasion,injured,male,swimming,unprovoked,NA,white shark,1862,2,1
+35,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1863,1,1
+37,torso,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1863,3,1
+37,leg,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1863,3,1
+39,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1865,11,NA
+40,leg,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1868,1,1
+41,leg,other: teeth marks,injured,male,swimming,unprovoked,NA,bull shark,1869,1,1
+42,foot,minor lacerations,injured,male,fishing,provoked,enticed shark,broadnose sevengill shark,1869,3,1
+43,thigh,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1870,1,1
+44,leg,minor lacerations,injured,male,spearfishing,provoked,NA,whaler shark,1870,5,1
+47,calf,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1874,1,1
+47,foot,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1874,1,1
+48,thigh,other: teeth marks,injured,male,swimming,unprovoked,NA,bull shark,1874,11,1
+49,foot,minor lacerations,injured,male,swimming,provoked,NA,wobbegong,1874,11,1
+51,leg,major lacerations,fatal,male,snorkeling,provoked,NA,tiger shark,1875,10,1
+52,foot,major lacerations,injured,male,swimming,provoked,enticed shark,white shark,1875,11,1
+53,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1875,12,1
+54,thigh,major lacerations,injured,male,snorkeling,provoked,NA,bull shark,1876,1,NA
+56,torso,major lacerations,fatal,male,snorkeling,provoked,NA,tiger shark,1876,2,1
+57,leg,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1876,2,1
+57,pelvic region,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1876,2,1
+59,leg,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1876,12,1
+61,foot,minor lacerations,injured,female,swimming,unprovoked,NA,white shark,1877,1,1
+62,thigh,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1877,3,1
+62,foot,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1877,3,1
+63,leg,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1877,12,1
+64,leg,minor lacerations,injured,male,swimming,provoked,NA,wobbegong,1877,12,1
+66,torso,minor lacerations,injured,male,swimming,unprovoked,NA,whaler shark,1878,3,1
+67,calf,major lacerations,injured,male,fishing,provoked,enticed shark,bull shark,1878,7,1
+69,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1879,6,1
+70,thigh,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1879,11,1
+72,foot,major lacerations,injured,female,swimming,unprovoked,NA,bull shark,1880,1,1
+73,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1880,1,1
+74,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1880,11,1
+76,foot,major lacerations,injured,female,NA,unprovoked,NA,tiger shark,1881,1,1
+77,leg,minor lacerations,injured,male,spearfishing,provoked,NA,tiger shark,1881,8,1
+79,arm,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1881,12,1
+81,torso,NA,fatal,male,NA,unprovoked,NA,white shark,1882,4,1
+82,calf,minor lacerations,injured,male,swimming,unprovoked,NA,wobbegong,1882,5,1
+83,torso,major lacerations,fatal,male,snorkeling,provoked,NA,tiger shark,1882,5,1
+85,torso,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1883,1,1
+86,torso,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1883,12,1
+90,calf,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1885,11,1
+92,arm,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1886,4,1
+92,hand,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1886,4,1
+94,torso,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1887,12,1
+94,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1887,12,1
+94,pelvic region,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1887,12,1
+96,torso,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1888,12,1
+98,thigh,major lacerations,injured,male,swimming,unprovoked,NA,broadnose sevengill shark,1890,1,1
+100,arm,minor lacerations,injured,male,snorkeling,provoked,physical contact,wobbegong,1891,6,1
+101,torso,major lacerations,fatal,male,diving,provoked,victim intentionally hurt shark,tiger shark,1892,1,1
+102,calf,other: teeth marks,injured,male,swimming,unprovoked,NA,bull shark,1892,3,1
+103,leg,other: teeth marks,injured,female,swimming,unprovoked,NA,whaler shark,1892,11,1
+104,leg,abrasion,injured,male,swimming,unprovoked,NA,bull shark,1892,12,1
+107,leg,minor lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1893,4,1
+108,arm,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1894,11,1
+110,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1895,2,1
+111,foot,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1895,3,1
+115,torso,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1895,12,1
+116,torso,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1896,1,1
+117,leg,NA,fatal,male,swimming,unprovoked,NA,white shark,1896,11,1
+118,thigh,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1897,1,1
+119,torso,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1897,12,1
+120,foot,minor lacerations,injured,male,fishing,provoked,enticed shark,bull shark,1898,9,1
+121,thigh,minor lacerations,injured,male,fishing,provoked,enticed shark,whaler shark,1898,12,1
+122,thigh,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1899,2,1
+123,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1899,12,1
+124,thigh,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1900,1,1
+125,arm,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1900,1,NA
+126,calf,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1900,9,1
+128,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1900,12,1
+129,leg,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1901,1,NA
+130,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1901,1,1
+131,head,minor lacerations,injured,male,swimming,provoked,NA,wobbegong,1901,2,1
+132,torso,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1901,4,NA
+132,shoulder,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1901,4,NA
+133,torso,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1901,4,NA
+134,torso,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1901,12,1
+134,leg,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1901,12,1
+134,pelvic region,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1901,12,1
+135,leg,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1902,1,1
+136,torso,abrasion,injured,male,swimming,provoked,NA,whaler shark,1902,1,1
+137,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1903,1,1
+139,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1903,3,1
+141,torso,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1904,3,1
+142,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1905,3,1
+143,thigh,major lacerations,fatal,male,snorkeling,provoked,enticed shark,tiger shark,1905,12,1
+144,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1906,1,1
+145,arm,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1906,4,1
+146,arm,major lacerations,fatal,male,snorkeling,provoked,NA,tiger shark,1906,8,1
+146,shoulder,major lacerations,fatal,male,snorkeling,provoked,NA,tiger shark,1906,8,1
+146,torso,major lacerations,fatal,male,snorkeling,provoked,NA,tiger shark,1906,8,1
+149,leg,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1907,8,1
+150,torso,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1907,10,1
+150,shoulder,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1907,10,1
+151,torso,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1907,12,1
+153,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1910,1,1
+154,shoulder,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1910,2,1
+154,torso,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1910,2,1
+154,leg,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1910,2,1
+156,foot,minor lacerations,injured,male,swimming,unprovoked,NA,NA,1910,11,1
+158,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1911,3,1
+158,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1911,3,1
+159,leg,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1911,10,1
+160,leg,major lacerations,injured,male,swimming,unprovoked,NA,dusky shark,1912,1,1
+160,pelvic region,major lacerations,injured,male,swimming,unprovoked,NA,dusky shark,1912,1,1
+161,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1912,1,1
+162,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1912,1,1
+164,arm,major lacerations,injured,male,fishing,provoked,NA,white shark,1912,2,1
+164,hand,major lacerations,injured,male,fishing,provoked,NA,white shark,1912,2,1
+165,calf,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1912,2,1
+165,foot,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1912,2,1
+166,leg,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1912,11,1
+167,head,minor lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1913,3,1
+168,leg,minor lacerations,injured,male,fishing,provoked,enticed shark,bull shark,1913,5,1
+169,head,major lacerations,injured,male,swimming,provoked,NA,NA,1913,6,1
+170,leg,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1913,11,1
+171,leg,minor lacerations,injured,male,swimming,unprovoked,NA,white shark,1913,12,1
+173,leg,minor lacerations,injured,female,swimming,unprovoked,NA,wobbegong,1914,1,1
+174,torso,abrasion,injured,male,boating,unprovoked,NA,bull shark,1914,2,1
+175,foot,minor lacerations,injured,male,spearfishing,provoked,NA,wobbegong,1914,2,1
+176,foot,minor lacerations,injured,male,fishing,provoked,enticed shark,bull shark,1914,4,1
+178,thigh,minor lacerations,injured,male,swimming,unprovoked,NA,NA,1914,12,1
+179,calf,minor lacerations,injured,male,NA,provoked,physical contact,wobbegong,1914,12,1
+180,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1915,1,1
+181,foot,minor lacerations,injured,male,boating,unprovoked,NA,wobbegong,1915,2,1
+182,leg,major lacerations,injured,male,swimming,unprovoked,NA,whaler shark,1915,11,1
+182,foot,major lacerations,injured,male,swimming,unprovoked,NA,whaler shark,1915,11,1
+183,arm,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1915,11,1
+183,torso,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1915,11,1
+185,leg,minor lacerations,injured,male,swimming,unprovoked,NA,white shark,1916,3,1
+187,leg,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1916,11,1
+188,leg,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1916,11,1
+189,leg,major lacerations,fatal,male,snorkeling,provoked,NA,tiger shark,1916,11,1
+190,arm,major lacerations,fatal,male,wading,unprovoked,NA,bull shark,1916,12,1
+190,torso,major lacerations,fatal,male,wading,unprovoked,NA,bull shark,1916,12,1
+191,calf,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1916,12,1
+192,leg,minor lacerations,injured,male,fishing,provoked,NA,whaler shark,1917,6,1
+193,thigh,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1917,12,1
+194,arm,major lacerations,injured,male,fishing,provoked,enticed shark,wobbegong,1918,1,1
+194,hand,major lacerations,injured,male,fishing,provoked,enticed shark,wobbegong,1918,1,1
+195,arm,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1918,3,NA
+195,hand,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1918,3,NA
+196,foot,minor lacerations,injured,male,swimming,provoked,physical contact,wobbegong,1918,3,1
+197,leg,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1918,3,1
+200,leg,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1918,9,1
+201,torso,major lacerations,fatal,male,snorkeling,provoked,NA,tiger shark,1918,11,1
+202,hand,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1919,1,1
+202,torso,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1919,1,1
+202,calf,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1919,1,1
+203,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1919,1,1
+204,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1919,1,1
+205,leg,minor lacerations,injured,male,swimming,provoked,victim intentionally moved into immediate proximity of shark,wobbegong,1919,12,1
+206,calf,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1919,12,1
+206,foot,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1919,12,1
+207,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1920,1,1
+209,torso,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1920,3,1
+210,arm,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1920,7,1
+210,shoulder,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1920,7,1
+210,torso,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1920,7,1
+211,arm,minor lacerations,injured,male,snorkeling,provoked,physical contact,wobbegong,1920,11,1
+211,hand,minor lacerations,injured,male,snorkeling,provoked,physical contact,wobbegong,1920,11,1
+212,leg,NA,injured,male,wading,unprovoked,NA,wobbegong,1920,11,1
+213,leg,NA,injured,male,wading,unprovoked,NA,wobbegong,1920,11,1
+213,hand,NA,injured,male,wading,unprovoked,NA,wobbegong,1920,11,1
+214,leg,minor lacerations,injured,male,fishing,provoked,enticed shark,NA,1920,12,1
+215,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1920,12,1
+216,arm,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1921,10,1
+217,leg,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1921,10,1
+219,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1921,11,1
+219,pelvic region,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1921,11,1
+220,torso,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1921,12,1
+221,thigh,minor lacerations,injured,male,swimming,unprovoked,NA,white shark,1922,1,1
+223,arm,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1922,2,1
+224,hand,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1922,3,1
+224,torso,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1922,3,1
+225,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1922,12,1
+226,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1923,1,1
+228,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1923,3,1
+229,torso,major lacerations,fatal,male,snorkeling,provoked,NA,tiger shark,1923,5,1
+230,foot,other: teeth marks,injured,male,fishing,provoked,enticed shark,wobbegong,1923,5,1
+233,arm,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1923,10,NA
+236,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1923,12,1
+237,arm,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1924,1,1
+237,torso,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1924,1,1
+237,foot,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1924,1,1
+238,foot,minor lacerations,injured,male,swimming,unprovoked,NA,wobbegong,1924,2,1
+239,leg,major lacerations,injured,female,swimming,unprovoked,NA,white shark,1924,2,1
+239,foot,major lacerations,injured,female,swimming,unprovoked,NA,white shark,1924,2,1
+241,leg,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1924,10,1
+242,leg,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1925,3,1
+243,arm,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1925,3,1
+243,torso,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1925,3,1
+244,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1925,11,1
+244,leg,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1925,11,1
+245,thigh,major lacerations,fatal,female,swimming,unprovoked,NA,white shark,1926,3,1
+247,arm,minor lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1926,11,NA
+249,torso,minor lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1927,1,NA
+249,shoulder,minor lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1927,1,NA
+250,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1927,1,1
+252,hand,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1927,3,1
+252,pelvic region,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1927,3,1
+253,leg,minor lacerations,injured,male,NA,provoked,NA,tiger shark,1927,4,1
+254,leg,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1927,4,NA
+255,leg,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1927,5,1
+257,arm,major lacerations,fatal,male,NA,provoked,enticed shark,tiger shark,1928,1,NA
+257,leg,major lacerations,fatal,male,NA,provoked,enticed shark,tiger shark,1928,1,NA
+259,torso,minor lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1928,3,1
+260,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1928,4,1
+261,calf,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1928,4,1
+262,hand,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1928,4,1
+262,leg,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1928,4,1
+262,torso,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1928,4,1
+263,arm,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1928,7,NA
+263,torso,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1928,7,NA
+264,arm,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1928,12,1
+264,hand,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1928,12,1
+265,arm,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1929,1,1
+265,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1929,1,1
+266,leg,other: teeth marks,injured,male,fishing,provoked,NA,wobbegong,1929,1,1
+267,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1929,1,1
+268,foot,minor lacerations,injured,male,snorkeling,provoked,physical contact,wobbegong,1929,2,1
+269,leg,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1929,2,1
+269,hand,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1929,2,1
+270,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1929,2,1
+273,leg,NA,injured,male,boating,unprovoked,NA,wobbegong,1929,3,1
+274,foot,NA,injured,male,boating,unprovoked,NA,wobbegong,1929,3,1
+276,arm,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1929,4,1
+276,hand,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1929,4,1
+277,leg,major lacerations,injured,male,fishing,provoked,capture of shark,bull shark,1929,4,1
+278,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1929,4,NA
+279,leg,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1929,5,1
+279,pelvic region,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1929,5,1
+280,leg,major lacerations,injured,male,spearfishing,provoked,NA,tiger shark,1929,9,1
+281,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1929,9,NA
+282,foot,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1929,10,NA
+283,torso,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1929,12,NA
+283,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1929,12,NA
+284,leg,minor lacerations,injured,female,swimming,unprovoked,NA,wobbegong,1929,12,1
+285,arm,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1929,12,1
+285,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1929,12,1
+285,pelvic region,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1929,12,1
+286,arm,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1929,12,NA
+286,torso,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1929,12,NA
+288,arm,major lacerations,injured,male,spearfishing,provoked,NA,tiger shark,1930,1,1
+290,arm,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1930,2,NA
+290,torso,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1930,2,NA
+293,leg,other: teeth marks,injured,male,fishing,provoked,enticed shark,wobbegong,1930,8,1
+294,torso,abrasion,injured,male,swimming,unprovoked,NA,bull shark,1930,12,1
+295,foot,minor lacerations,injured,male,fishing,provoked,"enticed shark, physical contact",wobbegong,1931,1,1
+296,torso,minor lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1931,1,1
+297,leg,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1931,1,NA
+297,pelvic region,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1931,1,NA
+299,thigh,major lacerations,fatal,male,swimming,provoked,enticed shark,bull shark,1931,3,1
+300,leg,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1931,11,1
+301,thigh,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1932,1,1
+302,foot,minor lacerations,injured,male,fishing,provoked,NA,bull shark,1932,2,1
+303,foot,minor lacerations,injured,male,fishing,provoked,enticed shark,wobbegong,1932,2,1
+304,arm,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1932,5,NA
+306,leg,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1932,8,NA
+306,pelvic region,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1932,8,NA
+307,torso,minor lacerations,injured,male,swimming,unprovoked,NA,white shark,1932,10,1
+308,leg,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1932,12,NA
+309,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1933,1,1
+311,arm,major lacerations,injured,male,snorkeling,provoked,enticed shark,tiger shark,1933,2,1
+311,shoulder,major lacerations,injured,male,snorkeling,provoked,enticed shark,tiger shark,1933,2,1
+312,leg,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1933,3,1
+314,leg,abrasion,injured,male,swimming,unprovoked,NA,bull shark,1933,6,1
+316,thigh,major lacerations,fatal,male,snorkeling,provoked,enticed shark,tiger shark,1933,9,1
+317,arm,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1933,10,1
+317,hand,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1933,10,1
+318,foot,minor lacerations,injured,male,swimming,provoked,physical contact,wobbegong,1933,10,1
+319,arm,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1934,1,1
+319,torso,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1934,1,1
+320,leg,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1934,1,1
+322,thigh,abrasion,injured,male,spearfishing,provoked,NA,tiger shark,1934,2,2
+323,leg,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1934,3,1
+323,pelvic region,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1934,3,1
+324,calf,minor lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1934,4,1
+325,leg,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1934,4,1
+325,torso,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1934,4,1
+326,torso,NA,fatal,male,swimming,unprovoked,NA,tiger shark,1934,8,3
+327,arm,major lacerations,fatal,male,snorkeling,provoked,NA,tiger shark,1934,10,NA
+328,arm,major lacerations,fatal,female,swimming,unprovoked,NA,tiger shark,1934,10,1
+328,torso,major lacerations,fatal,female,swimming,unprovoked,NA,tiger shark,1934,10,1
+328,thigh,major lacerations,fatal,female,swimming,unprovoked,NA,tiger shark,1934,10,1
+329,arm,major lacerations,injured,female,swimming,unprovoked,NA,bull shark,1934,12,1
+330,calf,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1934,12,1
+331,torso,NA,fatal,male,swimming,unprovoked,NA,bull shark,1934,12,1
+332,leg,abrasion,injured,female,swimming,unprovoked,NA,bull shark,1934,12,1
+334,thigh,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,1935,2,1
+335,arm,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1935,3,1
+335,torso,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1935,3,1
+335,pelvic region,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1935,3,1
+336,leg,other: teeth marks,injured,male,snorkeling,unprovoked,NA,whaler shark,1935,3,1
+336,pelvic region,other: teeth marks,injured,male,snorkeling,unprovoked,NA,whaler shark,1935,3,1
+337,hand,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1935,3,1
+337,thigh,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1935,3,1
+338,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1935,3,1
+339,arm,minor lacerations,injured,male,snorkeling,provoked,NA,whaler shark,1935,5,NA
+339,hand,minor lacerations,injured,male,snorkeling,provoked,NA,whaler shark,1935,5,NA
+340,thigh,major lacerations,fatal,male,snorkeling,provoked,NA,tiger shark,1935,8,1
+341,arm,minor lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1935,11,1
+341,shoulder,minor lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1935,11,1
+343,leg,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1936,1,1
+344,torso,NA,fatal,male,swimming,unprovoked,NA,white shark,1936,1,1
+347,arm,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1936,3,1
+348,arm,minor lacerations,injured,male,swimming,unprovoked,NA,whaler shark,1936,3,NA
+348,hand,minor lacerations,injured,male,swimming,unprovoked,NA,whaler shark,1936,3,NA
+349,arm,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1936,4,1
+349,torso,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1936,4,1
+349,foot,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1936,4,1
+350,leg,major lacerations,injured,male,snorkeling,provoked,NA,NA,1936,5,NA
+351,torso,major lacerations,fatal,male,snorkeling,provoked,NA,tiger shark,1936,6,1
+352,torso,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1936,7,1
+353,foot,other: teeth marks,injured,male,snorkeling,provoked,NA,whaler shark,1936,8,NA
+354,leg,minor lacerations,injured,male,swimming,provoked,physical contact,wobbegong,1936,11,1
+355,foot,minor lacerations,injured,male,swimming,unprovoked,NA,wobbegong,1936,11,1
+356,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1936,12,1
+358,torso,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1937,2,1
+358,leg,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1937,2,1
+359,foot,minor lacerations,injured,male,swimming,unprovoked,NA,wobbegong,1937,2,1
+360,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1937,5,NA
+360,hand,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1937,5,NA
+361,head,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1937,8,1
+362,torso,other: teeth marks,injured,male,swimming,unprovoked,NA,white shark,1937,10,1
+363,arm,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1937,10,1
+363,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1937,10,1
+363,leg,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1937,10,1
+364,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1937,10,1
+365,leg,abrasion,injured,male,swimming,unprovoked,NA,bull shark,1937,11,1
+366,calf,major lacerations,injured,male,snorkeling,provoked,enticed shark,tiger shark,1937,11,1
+366,foot,major lacerations,injured,male,snorkeling,provoked,enticed shark,tiger shark,1937,11,1
+367,thigh,major lacerations,injured,male,fishing,provoked,NA,tiger shark,1938,1,1
+368,leg,major lacerations,injured,male,swimming,provoked,victim intentionally moved into immediate proximity of shark,bull shark,1938,1,1
+368,foot,major lacerations,injured,male,swimming,provoked,victim intentionally moved into immediate proximity of shark,bull shark,1938,1,1
+370,leg,major lacerations,injured,male,boating,unprovoked,NA,whaler shark,1938,3,1
+373,foot,minor lacerations,injured,male,fishing,provoked,NA,tiger shark,1938,10,1
+374,foot,other: teeth marks,injured,male,swimming,provoked,NA,wobbegong,1938,11,1
+376,leg,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1939,9,1
+377,foot,major lacerations,injured,male,swimming,unprovoked,NA,NA,1939,10,1
+378,thigh,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1939,10,1
+379,leg,surface wound,injured,male,swimming,unprovoked,NA,bull shark,1939,12,1
+380,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1939,12,1
+380,foot,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1939,12,1
+381,head,major lacerations,injured,male,snorkeling,provoked,enticed shark,tiger shark,1940,1,1
+382,torso,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1940,1,1
+382,shoulder,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1940,1,1
+383,arm,minor lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1940,1,1
+383,torso,minor lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1940,1,1
+384,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1940,1,1
+384,leg,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1940,1,1
+385,arm,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1940,2,1
+386,foot,minor lacerations,injured,male,snorkeling,provoked,enticed shark,wobbegong,1940,3,1
+388,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1940,12,1
+391,leg,minor lacerations,injured,male,swimming,unprovoked,NA,NA,1941,11,1
+392,foot,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1941,12,1
+393,torso,major lacerations,fatal,female,swimming,unprovoked,NA,bull shark,1942,1,1
+395,arm,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1942,5,1
+396,leg,major lacerations,injured,male,snorkeling,provoked,enticed shark,NA,1942,8,1
+397,leg,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1942,9,1
+398,leg,major lacerations,fatal,female,swimming,unprovoked,NA,bull shark,1942,12,1
+399,torso,minor lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1943,1,1
+400,leg,major lacerations,injured,male,boarding,unprovoked,NA,white shark,1944,1,1
+401,arm,minor lacerations,injured,male,fishing,provoked,enticed shark,wobbegong,1945,2,1
+401,hand,minor lacerations,injured,male,fishing,provoked,enticed shark,wobbegong,1945,2,1
+403,foot,minor lacerations,injured,male,swimming,unprovoked,NA,NA,1946,1,1
+404,leg,major lacerations,fatal,female,swimming,unprovoked,NA,bull shark,1946,1,1
+405,thigh,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1946,2,1
+405,calf,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1946,2,1
+405,foot,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1946,2,1
+406,arm,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1946,4,1
+406,leg,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1946,4,1
+407,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1946,8,1
+408,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1946,10,1
+409,arm,major lacerations,fatal,male,snorkeling,provoked,NA,tiger shark,1946,11,1
+410,arm,minor lacerations,injured,male,swimming,unprovoked,NA,white shark,1946,12,1
+410,hand,minor lacerations,injured,male,swimming,unprovoked,NA,white shark,1946,12,1
+412,leg,major lacerations,injured,male,wading,unprovoked,NA,tiger shark,1947,10,1
+413,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1947,11,1
+414,foot,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1947,11,1
+415,thigh,minor lacerations,injured,male,fishing,provoked,enticed shark,bull shark,1947,12,1
+416,leg,other: teeth marks,injured,male,swimming,provoked,phyical contact,wobbegong,1948,1,1
+417,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1948,2,1
+417,leg,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1948,2,1
+418,leg,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1948,11,1
+419,arm,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1948,12,1
+419,leg,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1948,12,1
+419,pelvic region,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1948,12,1
+422,leg,minor lacerations,injured,male,NA,provoked,NA,wobbegong,1949,1,1
+424,leg,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1949,1,1
+424,hand,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1949,1,1
+426,leg,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1949,4,1
+427,arm,major lacerations,injured,female,swimming,unprovoked,NA,bull shark,1949,5,1
+428,thigh,minor lacerations,injured,male,swimming,unprovoked,NA,white shark,1949,8,1
+429,torso,abrasion,injured,male,swimming,unprovoked,NA,tiger shark,1949,8,1
+430,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1949,8,1
+431,arm,minor lacerations,injured,male,swimming,provoked,enticed shark,wobbegong,1949,11,2
+432,foot,minor lacerations,injured,male,swimming,provoked,NA,wobbegong,1950,1,1
+434,hand,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1950,11,1
+434,pelvic region,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1950,11,1
+436,leg,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1950,12,1
+436,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1950,12,1
+437,thigh,abrasion,injured,male,spearfishing,provoked,NA,bull shark,1951,2,1
+437,torso,abrasion,injured,male,spearfishing,provoked,NA,bull shark,1951,2,1
+438,leg,major lacerations,injured,male,swimming,unprovoked,NA,wobbegong,1951,2,1
+439,torso,minor lacerations,injured,male,boarding,provoked,physical contact,wobbegong,1951,3,1
+440,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1951,9,1
+440,torso,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1951,9,1
+441,hand,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1951,10,1
+441,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1951,10,1
+441,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1951,10,1
+442,arm,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1951,12,1
+442,leg,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1951,12,1
+442,torso,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1951,12,1
+444,calf,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,1952,1,1
+444,foot,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,1952,1,1
+446,arm,abrasion,injured,male,fishing,provoked,NA,wobbegong,1952,5,1
+446,hand,abrasion,injured,male,fishing,provoked,NA,wobbegong,1952,5,1
+447,torso,abrasion,injured,male,swimming,unprovoked,NA,white shark,1952,11,1
+448,thigh,major lacerations,injured,male,fishing,provoked,enticed shark,white shark,1952,12,1
+449,leg,major lacerations,injured,male,spearfishing,provoked,NA,wobbegong,1953,2,1
+450,head,other: teeth marks,injured,male,spearfishing,provoked,NA,wobbegong,1953,2,1
+451,foot,minor lacerations,injured,male,spearfishing,provoked,NA,wobbegong,1953,2,1
+452,arm,minor lacerations,injured,male,spearfishing,provoked,NA,tiger shark,1953,3,1
+454,arm,abrasion,injured,male,swimming,unprovoked,NA,white shark,1953,12,1
+454,leg,abrasion,injured,male,swimming,unprovoked,NA,white shark,1953,12,1
+455,torso,surface wound,injured,male,swimming,unprovoked,NA,white shark,1953,12,1
+456,arm,minor lacerations,injured,male,NA,provoked,physical contact,wobbegong,1954,1,1
+456,hand,minor lacerations,injured,male,NA,provoked,physical contact,wobbegong,1954,1,1
+457,arm,major lacerations,injured,female,spearfishing,provoked,NA,tiger shark,1954,1,1
+458,arm,minor lacerations,injured,male,swimming,unprovoked,NA,whaler shark,1954,1,1
+459,thigh,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1954,2,1
+460,arm,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1954,6,1
+460,shoulder,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1954,6,1
+462,leg,major lacerations,fatal,male,spearfishing,provoked,NA,bull shark,1955,1,1
+462,hand,major lacerations,fatal,male,spearfishing,provoked,NA,bull shark,1955,1,1
+463,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1955,2,1
+465,arm,minor lacerations,injured,male,spearfishing,provoked,NA,wobbegong,1955,10,1
+465,hand,minor lacerations,injured,male,spearfishing,provoked,NA,wobbegong,1955,10,1
+466,leg,minor lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1956,1,1
+467,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,1956,2,1
+468,leg,minor lacerations,injured,male,swimming,unprovoked,NA,wobbegong,1956,2,1
+471,torso,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1956,3,1
+473,arm,other: teeth marks,injured,male,diving,provoked,physical contact,wobbegong,1956,8,1
+476,foot,minor lacerations,injured,male,swimming,unprovoked,NA,wobbegong,1957,4,1
+477,arm,major lacerations,injured,male,swimming,provoked,enticed shark,tiger shark,1957,4,1
+477,shoulder,major lacerations,injured,male,swimming,provoked,enticed shark,tiger shark,1957,4,1
+478,thigh,minor lacerations,injured,male,spearfishing,provoked,enticed shark,white shark,1957,5,1
+479,arm,major lacerations,injured,male,snorkeling,provoked,NA,tiger shark,1957,7,1
+480,foot,other: teeth marks,injured,male,swimming,unprovoked,NA,wobbegong,1958,1,1
+481,leg,minor lacerations,injured,male,spearfishing,provoked,NA,white shark,1958,1,1
+483,leg,major lacerations,fatal,male,spearfishing,provoked,NA,tiger shark,1958,3,1
+485,arm,minor lacerations,injured,male,spearfishing,provoked,NA,wobbegong,1958,9,1
+485,hand,minor lacerations,injured,male,spearfishing,provoked,NA,wobbegong,1958,9,1
+486,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1958,11,1
+487,calf,abrasion,injured,male,fishing,provoked,enticed shark,bull shark,1959,1,1
+488,foot,minor lacerations,injured,male,swimming,unprovoked,NA,wobbegong,1959,1,1
+490,leg,abrasion,injured,male,boating,unprovoked,NA,white shark,1959,1,1
+492,arm,major lacerations,injured,male,NA,provoked,enticed shark,tiger shark,1959,4,1
+492,hand,major lacerations,injured,male,NA,provoked,enticed shark,tiger shark,1959,4,1
+494,leg,major lacerations,injured,male,swimming,provoked,NA,tiger shark,1959,11,1
+495,leg,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1959,11,1
+498,head,minor lacerations,injured,male,spearfishing,provoked,NA,bronze whaler shark,1960,1,1
+499,leg,major lacerations,fatal,male,snorkeling,unprovoked,NA,bull shark,1960,1,1
+500,head,minor lacerations,injured,male,spearfishing,provoked,NA,bronze whaler shark,1960,4,1
+501,arm,abrasion,injured,male,swimming,unprovoked,NA,white shark,1960,4,1
+501,torso,abrasion,injured,male,swimming,unprovoked,NA,white shark,1960,4,1
+503,arm,minor lacerations,injured,male,swimming,unprovoked,NA,whaler shark,1960,11,1
+503,shoulder,minor lacerations,injured,male,swimming,unprovoked,NA,whaler shark,1960,11,1
+504,arm,abrasion,injured,male,spearfishing,provoked,NA,wobbegong,1960,11,1
+505,torso,abrasion,injured,female,swimming,unprovoked,NA,whaler shark,1960,12,1
+506,thigh,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1960,12,1
+507,head,minor lacerations,injured,male,swimming,provoked,enticed shark,dogfish,1961,1,1
+510,leg,abrasion,injured,male,spearfishing,provoked,NA,bronze whaler shark,1961,3,1
+511,torso,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1961,3,1
+512,arm,major lacerations,injured,male,spearfishing,provoked,NA,white shark,1961,3,1
+512,leg,major lacerations,injured,male,spearfishing,provoked,NA,white shark,1961,3,1
+514,arm,major lacerations,fatal,male,boarding,unprovoked,NA,bull shark,1961,12,1
+514,leg,major lacerations,fatal,male,boarding,unprovoked,NA,bull shark,1961,12,1
+515,arm,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1961,12,1
+515,hand,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1961,12,1
+516,arm,major lacerations,fatal,female,swimming,unprovoked,NA,tiger shark,1961,12,1
+516,thigh,major lacerations,fatal,female,swimming,unprovoked,NA,tiger shark,1961,12,1
+517,leg,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1961,12,1
+518,foot,major lacerations,injured,male,boarding,unprovoked,NA,white shark,1962,1,1
+520,leg,other: teeth marks,injured,male,swimming,provoked,physical contact,wobbegong,1962,2,1
+522,leg,major lacerations,fatal,male,spearfishing,provoked,NA,white shark,1962,12,1
+523,leg,major lacerations,fatal,female,wading,unprovoked,NA,bull shark,1963,1,1
+524,calf,minor lacerations,injured,male,spearfishing,provoked,NA,bronze whaler shark,1963,2,1
+525,arm,major lacerations,injured,male,boarding,unprovoked,NA,white shark,1963,4,1
+526,arm,minor lacerations,injured,male,spearfishing,provoked,NA,white shark,1963,12,1
+526,torso,minor lacerations,injured,male,spearfishing,provoked,NA,white shark,1963,12,1
+528,arm,other: teeth marks,injured,male,spearfishing,provoked,enticed shark,wobbegong,1964,1,1
+529,thigh,major lacerations,injured,male,boarding,unprovoked,NA,white shark,1964,3,1
+530,leg,other: teeth marks,injured,male,swimming,provoked,NA,NA,1964,10,NA
+531,leg,major lacerations,injured,male,snorkeling,provoked,NA,white shark,1964,11,1
+532,thigh,minor lacerations,injured,male,wading,provoked,NA,wobbegong,1965,1,1
+533,thigh,other: teeth marks,injured,male,boarding,unprovoked,NA,tiger shark,1965,11,1
+534,leg,other: teeth marks,injured,male,spearfishing,provoked,enticed shark,wobbegong,1965,12,1
+535,arm,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1966,2,1
+535,leg,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1966,2,1
+536,arm,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1966,5,1
+536,shoulder,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,1966,5,1
+538,leg,major lacerations,injured,male,spearfishing,provoked,NA,wobbegong,1966,12,1
+539,torso,major lacerations,injured,male,spearfishing,provoked,NA,bronze whaler shark,1966,12,1
+539,shoulder,major lacerations,injured,male,spearfishing,provoked,NA,bronze whaler shark,1966,12,1
+540,arm,minor lacerations,injured,male,swimming,provoked,enticed shark,white shark,1966,12,1
+541,arm,major lacerations,injured,male,spearfishing,provoked,NA,wobbegong,1966,12,1
+541,hand,major lacerations,injured,male,spearfishing,provoked,NA,wobbegong,1966,12,1
+542,arm,minor lacerations,injured,male,spearfishing,provoked,NA,bronze whaler shark,1967,4,1
+542,hand,minor lacerations,injured,male,spearfishing,provoked,NA,bronze whaler shark,1967,4,1
+543,torso,major lacerations,fatal,male,spearfishing,provoked,NA,white shark,1967,8,1
+544,thigh,minor lacerations,injured,female,swimming,unprovoked,NA,bull shark,1968,2,1
+547,leg,minor lacerations,injured,male,snorkeling,provoked,NA,bronze whaler shark,1969,1,1
+548,leg,minor lacerations,injured,male,spearfishing,provoked,NA,wobbegong,1969,6,1
+548,hand,minor lacerations,injured,male,spearfishing,provoked,NA,wobbegong,1969,6,1
+549,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1969,11,1
+550,torso,minor lacerations,injured,male,swimming,unprovoked,NA,school shark,1971,1,1
+551,arm,major lacerations,injured,male,spearfishing,provoked,NA,whaler shark,1971,2,NA
+551,hand,major lacerations,injured,male,spearfishing,provoked,NA,whaler shark,1971,2,NA
+553,leg,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,1972,2,1
+554,leg,minor lacerations,injured,female,swimming,unprovoked,NA,NA,1972,4,1
+555,foot,minor lacerations,injured,male,diving,provoked,NA,white shark,1972,8,1
+556,thigh,major lacerations,injured,male,boarding,unprovoked,NA,white shark,1972,10,1
+557,arm,minor lacerations,injured,male,spearfishing,provoked,NA,whaler shark,1972,10,1
+559,foot,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,1973,1,1
+560,arm,minor lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1973,3,3
+560,hand,minor lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1973,3,3
+561,foot,major lacerations,injured,male,boarding,unprovoked,NA,white shark,1973,8,1
+562,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1973,11,1
+563,arm,major lacerations,fatal,male,diving,provoked,NA,white shark,1974,1,1
+563,leg,major lacerations,fatal,male,diving,provoked,NA,white shark,1974,1,1
+563,torso,major lacerations,fatal,male,diving,provoked,NA,white shark,1974,1,1
+564,torso,NA,fatal,male,swimming,unprovoked,NA,tiger shark,1974,9,1
+566,torso,NA,fatal,male,boarding,unprovoked,NA,white shark,1975,1,1
+567,thigh,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,1975,2,1
+568,leg,major lacerations,fatal,male,snorkeling,provoked,enticed shark,white shark,1975,2,1
+569,torso,minor lacerations,injured,male,snorkeling,provoked,NA,wobbegong,1975,2,1
+569,shoulder,minor lacerations,injured,male,snorkeling,provoked,NA,wobbegong,1975,2,1
+570,arm,major lacerations,injured,female,swimming,unprovoked,NA,tiger shark,1975,3,1
+570,hand,major lacerations,injured,female,swimming,unprovoked,NA,tiger shark,1975,3,1
+571,leg,major lacerations,injured,male,boarding,unprovoked,NA,white shark,1975,7,1
+571,pelvic region,major lacerations,injured,male,boarding,unprovoked,NA,white shark,1975,7,1
+573,leg,minor lacerations,injured,male,spearfishing,provoked,NA,wobbegong,1975,11,1
+574,leg,major lacerations,injured,male,spearfishing,provoked,NA,white shark,1976,9,1
+577,torso,NA,fatal,male,swimming,unprovoked,NA,tiger shark,1977,3,1
+578,leg,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1977,4,1
+579,arm,major lacerations,fatal,male,floating,unprovoked,NA,tiger shark,1977,8,1
+579,torso,major lacerations,fatal,male,floating,unprovoked,NA,tiger shark,1977,8,1
+579,foot,major lacerations,fatal,male,floating,unprovoked,NA,tiger shark,1977,8,1
+580,thigh,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,1977,8,1
+583,leg,other: teeth marks,injured,male,swimming,unprovoked,NA,bull shark,1978,12,1
+585,thigh,minor lacerations,injured,male,swimming,unprovoked,NA,whaler shark,1979,9,1
+586,arm,minor lacerations,injured,male,diving,provoked,enticed shark,wobbegong,1980,1,1
+587,arm,minor lacerations,injured,male,spearfishing,provoked,NA,bronze whaler shark,1980,3,1
+587,hand,minor lacerations,injured,male,spearfishing,provoked,NA,bronze whaler shark,1980,3,1
+588,calf,minor lacerations,injured,male,boarding,unprovoked,NA,whaler shark,1980,3,1
+590,head,minor lacerations,injured,female,diving,provoked,enticed shark,grey reef shark,1980,10,1
+591,torso,major lacerations,injured,male,swimming,unprovoked,NA,white shark,1980,11,1
+593,leg,surface wound,injured,male,swimming,unprovoked,NA,wobbegong,1981,2,1
+594,foot,other: teeth marks,injured,male,wading,unprovoked,NA,wobbegong,1981,2,1
+595,torso,major lacerations,injured,female,swimming,unprovoked,NA,tiger shark,1981,12,NA
+598,leg,major lacerations,fatal,male,boarding,unprovoked,NA,white shark,1982,3,1
+602,thigh,minor lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1983,11,NA
+603,arm,minor lacerations,injured,male,diving,provoked,NA,white shark,1983,12,1
+603,hand,minor lacerations,injured,male,diving,provoked,NA,white shark,1983,12,1
+604,arm,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1984,2,NA
+604,hand,major lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1984,2,NA
+605,calf,minor lacerations,injured,male,wading,unprovoked,NA,whaler shark,1984,3,1
+606,leg,other: teeth marks,injured,male,wading,unprovoked,NA,wobbegong,1984,3,1
+608,arm,minor lacerations,injured,female,wading,unprovoked,NA,tiger shark,1984,9,1
+608,head,minor lacerations,injured,female,wading,unprovoked,NA,tiger shark,1984,9,1
+608,torso,minor lacerations,injured,female,wading,unprovoked,NA,tiger shark,1984,9,1
+611,arm,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1984,11,1
+611,head,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1984,11,1
+611,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,1984,11,1
+613,thigh,minor lacerations,injured,female,diving,provoked,victim intentionally moved into immediate proximity of shark,wobbegong,1985,3,1
+614,torso,major lacerations,fatal,female,snorkeling,unprovoked,NA,white shark,1985,3,1
+615,arm,surface wound,injured,male,diving,provoked,enticed shark,whitetip reef shark,1985,9,1
+615,hand,surface wound,injured,male,diving,provoked,enticed shark,whitetip reef shark,1985,9,1
+616,thigh,other: teeth marks,injured,male,diving,provoked,physical contact,wobbegong,1985,12,NA
+618,leg,other: teeth marks,injured,male,swimming,provoked,enticed shark,wobbegong,1986,3,1
+619,arm,major lacerations,fatal,male,windsurfing,unprovoked,NA,white shark,1986,4,NA
+620,arm,minor lacerations,injured,male,diving,unprovoked,NA,wobbegong,1986,5,1
+620,hand,minor lacerations,injured,male,diving,unprovoked,NA,wobbegong,1986,5,1
+621,thigh,other: teeth marks,injured,female,diving,unprovoked,NA,wobbegong,1986,8,1
+623,calf,minor lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1987,1,1
+624,torso,abrasion,injured,female,diving,provoked,enticed shark,whitetip reef shark,1987,1,1
+624,pelvic region,abrasion,injured,female,diving,provoked,enticed shark,whitetip reef shark,1987,1,1
+625,thigh,other: teeth marks,injured,female,diving,provoked,victim intentionally hurt shark,wobbegong,1987,2,1
+626,leg,NA,injured,male,boarding,unprovoked,NA,white shark,1987,3,1
+627,leg,other: teeth marks,injured,male,swimming,unprovoked,NA,wobbegong,1987,4,1
+629,arm,minor lacerations,injured,female,swimming,unprovoked,NA,bull shark,1987,10,1
+631,calf,minor lacerations,injured,female,swimming,unprovoked,NA,white shark,1988,7,1
+632,leg,other: teeth marks,injured,male,boarding,unprovoked,NA,white shark,1988,10,1
+632,hand,other: teeth marks,injured,male,boarding,unprovoked,NA,white shark,1988,10,1
+634,calf,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,1988,10,1
+635,torso,NA,fatal,male,swimming,unprovoked,NA,tiger shark,1988,11,3
+637,arm,NA,injured,male,diving,provoked,physical contact,wobbegong,1989,1,1
+639,leg,other: teeth marks,injured,male,snorkeling,unprovoked,NA,wobbegong,1989,1,1
+640,torso,other: teeth marks,injured,male,boarding,unprovoked,NA,white shark,1989,1,1
+642,thigh,minor lacerations,injured,male,spearfishing,provoked,NA,whaler shark,1989,3,1
+643,thigh,major lacerations,fatal,male,boarding,unprovoked,NA,white shark,1989,3,NA
+646,thigh,minor lacerations,injured,female,swimming,unprovoked,NA,bull shark,1989,10,1
+647,thigh,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,1989,11,1
+648,calf,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1989,11,1
+649,arm,other: teeth marks,injured,male,diving,unprovoked,NA,wobbegong,1989,12,1
+649,hand,other: teeth marks,injured,male,diving,unprovoked,NA,wobbegong,1989,12,1
+650,leg,minor lacerations,injured,male,swimming,provoked,capture of shark,tiger shark,1989,12,1
+653,torso,NA,fatal,male,snorkeling,provoked,NA,tiger shark,1990,4,1
+654,calf,abrasion,injured,female,snorkeling,provoked,enticed shark,hammerhead shark,1990,5,1
+655,arm,other: teeth marks,injured,male,snorkeling,provoked,enticed shark,hammerhead shark,1990,5,1
+655,hand,other: teeth marks,injured,male,snorkeling,provoked,enticed shark,hammerhead shark,1990,5,1
+656,foot,abrasion,injured,male,wading,unprovoked,NA,wobbegong,1990,9,1
+657,leg,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1990,10,1
+657,pelvic region,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,1990,10,1
+658,foot,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,1990,10,1
+659,arm,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1990,11,1
+659,torso,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1990,11,1
+659,pelvic region,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1990,11,1
+660,leg,minor lacerations,injured,male,boarding,unprovoked,NA,NA,1991,1,1
+663,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1991,1,1
+663,pelvic region,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1991,1,1
+664,arm,minor lacerations,injured,male,diving,provoked,victim intentionally moved into immediate proximity of shark,grey nurse shark,1991,3,1
+664,leg,minor lacerations,injured,male,diving,provoked,victim intentionally moved into immediate proximity of shark,grey nurse shark,1991,3,1
+665,torso,major lacerations,fatal,male,diving,unprovoked,NA,white shark,1991,9,1
+666,leg,abrasion,injured,male,boarding,unprovoked,NA,white shark,1991,11,1
+667,leg,major lacerations,injured,male,boarding,unprovoked,NA,white shark,1992,1,1
+670,leg,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,1992,3,1
+670,pelvic region,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,1992,3,1
+671,torso,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,1992,8,1
+673,arm,minor lacerations,injured,male,spearfishing,provoked,NA,whitetip reef shark,1993,1,1
+675,calf,minor lacerations,injured,male,spearfishing,provoked,NA,white shark,1993,4,1
+677,torso,major lacerations,fatal,male,diving,unprovoked,NA,white shark,1993,6,1
+680,thigh,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1994,1,1
+681,foot,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1994,1,1
+682,foot,other: teeth marks,injured,male,fishing,provoked,NA,wobbegong,1994,2,1
+683,arm,other: teeth marks,injured,female,swimming,unprovoked,NA,whaler shark,1994,4,1
+683,hand,other: teeth marks,injured,female,swimming,unprovoked,NA,whaler shark,1994,4,1
+684,torso,other: teeth marks,injured,male,diving,provoked,physical contact,wobbegong,1994,11,1
+686,foot,other: teeth marks,injured,male,boarding,unprovoked,NA,wobbegong,1995,2,1
+687,arm,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,1995,3,1
+689,arm,minor lacerations,injured,male,diving,unprovoked,NA,wobbegong,1995,4,1
+689,hand,minor lacerations,injured,male,diving,unprovoked,NA,wobbegong,1995,4,1
+691,torso,major lacerations,fatal,male,diving,unprovoked,NA,white shark,1995,9,1
+692,leg,minor lacerations,injured,female,wading,unprovoked,NA,tiger shark,1995,10,1
+693,thigh,other: teeth marks,injured,male,NA,provoked,NA,bull shark,1995,11,1
+694,leg,minor lacerations,injured,male,swimming,unprovoked,NA,tiger shark,1995,11,1
+695,arm,abrasion,injured,male,swimming,unprovoked,NA,bull shark,1995,12,1
+696,calf,minor lacerations,injured,female,wading,unprovoked,NA,bull shark,1996,1,1
+697,leg,other: teeth marks,injured,male,spearfishing,provoked,NA,wobbegong,1996,1,1
+698,thigh,other: teeth marks,injured,male,swimming,unprovoked,NA,bull shark,1996,2,1
+699,foot,minor lacerations,injured,male,wading,provoked,enticed shark,galapagos shark,1996,2,1
+700,arm,minor lacerations,injured,female,swimming,unprovoked,NA,whaler shark,1996,3,1
+700,leg,minor lacerations,injured,female,swimming,unprovoked,NA,whaler shark,1996,3,1
+701,leg,other: teeth marks,injured,female,swimming,unprovoked,NA,wobbegong,1996,4,1
+702,thigh,other: teeth marks,injured,male,swimming,unprovoked,NA,wobbegong,1996,4,1
+704,thigh,abrasion,injured,male,wading,unprovoked,NA,wobbegong,1996,9,1
+705,leg,other: teeth marks,injured,female,boarding,unprovoked,NA,wobbegong,1996,12,1
+706,foot,minor lacerations,injured,female,boarding,unprovoked,NA,wobbegong,1996,12,1
+707,leg,minor lacerations,injured,male,snorkeling,unprovoked,NA,tiger shark,1997,1,1
+708,leg,other: teeth marks,injured,male,boarding,unprovoked,NA,bull shark,1997,1,1
+710,arm,minor lacerations,injured,male,diving,unprovoked,NA,grey reef shark,1997,2,1
+710,shoulder,minor lacerations,injured,male,diving,unprovoked,NA,grey reef shark,1997,2,1
+711,leg,major lacerations,injured,female,swimming,unprovoked,NA,bull shark,1997,2,1
+713,calf,minor lacerations,injured,male,boarding,unprovoked,NA,tiger shark,1997,7,1
+714,head,abrasion,injured,male,boarding,unprovoked,NA,white shark,1997,10,1
+716,arm,minor lacerations,injured,male,diving,unprovoked,NA,white shark,1997,11,1
+716,shoulder,minor lacerations,injured,male,diving,unprovoked,NA,white shark,1997,11,1
+717,leg,minor lacerations,injured,male,wading,unprovoked,NA,wobbegong,1997,12,1
+718,leg,minor lacerations,injured,male,swimming,unprovoked,NA,wobbegong,1997,12,1
+719,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,1997,12,1
+720,calf,minor lacerations,injured,male,diving,provoked,NA,wobbegong,1998,1,1
+722,foot,other: teeth marks,injured,male,boarding,unprovoked,NA,wobbegong,1998,1,1
+723,torso,major lacerations,fatal,male,snorkeling,unprovoked,NA,white shark,1998,6,1
+723,leg,major lacerations,fatal,male,snorkeling,unprovoked,NA,white shark,1998,6,1
+724,thigh,minor lacerations,injured,male,diving,unprovoked,NA,wobbegong,1998,9,1
+725,arm,minor lacerations,injured,male,diving,provoked,physical contact,wobbegong,1998,10,1
+725,hand,minor lacerations,injured,male,diving,provoked,physical contact,wobbegong,1998,10,1
+726,calf,other: teeth marks,injured,female,boarding,unprovoked,NA,wobbegong,1998,12,1
+727,calf,minor lacerations,injured,male,spearfishing,provoked,NA,whaler shark,1998,12,1
+728,arm,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,1999,2,1
+729,torso,major lacerations,fatal,male,boarding,unprovoked,NA,white shark,1999,5,1
+730,thigh,minor lacerations,injured,male,diving,provoked,physical contact,wobbegong,1999,10,1
+734,arm,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2000,2,1
+734,torso,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2000,2,1
+735,foot,other: teeth marks,injured,male,swimming,unprovoked,NA,wobbegong,2000,2,1
+736,calf,major lacerations,injured,male,swimming,unprovoked,NA,white shark,2000,3,1
+737,thigh,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2000,3,1
+739,foot,other: teeth marks,injured,male,swimming,unprovoked,NA,bull shark,2000,3,1
+742,foot,other: teeth marks,injured,female,wading,provoked,physical contact,wobbegong,2000,4,1
+743,torso,NA,fatal,male,boarding,unprovoked,NA,white shark,2000,9,1
+744,torso,NA,fatal,male,boarding,unprovoked,NA,white shark,2000,9,1
+746,foot,minor lacerations,injured,male,swimming,unprovoked,NA,white shark,2000,11,1
+749,torso,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,2000,11,1
+749,leg,major lacerations,fatal,male,swimming,unprovoked,NA,white shark,2000,11,1
+750,arm,minor lacerations,injured,male,spearfishing,provoked,NA,whaler shark,2000,12,1
+751,arm,minor lacerations,injured,male,diving,unprovoked,NA,wobbegong,2000,12,1
+751,hand,minor lacerations,injured,male,diving,unprovoked,NA,wobbegong,2000,12,1
+754,calf,other: teeth marks,injured,male,boarding,unprovoked,NA,tiger shark,2001,2,1
+755,calf,other: teeth marks,injured,male,snorkeling,unprovoked,NA,wobbegong,2001,3,1
+756,calf,major lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2001,4,1
+757,arm,abrasion,injured,male,snorkeling,provoked,physical contact,wobbegong,2001,4,1
+758,torso,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2001,5,1
+760,arm,minor lacerations,injured,female,snorkeling,provoked,enticed shark,silvertip shark,2001,10,1
+761,torso,surface wound,injured,male,boarding,unprovoked,NA,white shark,2001,11,1
+762,foot,other: teeth marks,injured,male,swimming,unprovoked,NA,wobbegong,2001,12,1
+765,thigh,minor lacerations,injured,male,swimming,unprovoked,NA,shortfin mako shark,2002,1,1
+766,arm,abrasion,injured,male,boarding,unprovoked,NA,bull shark,2002,1,1
+767,foot,minor lacerations,injured,male,boarding,unprovoked,NA,whaler shark,2002,2,1
+770,leg,major lacerations,fatal,male,diving,provoked,enticed shark,white shark,2002,4,1
+771,foot,other: teeth marks,injured,male,swimming,unprovoked,NA,wobbegong,2002,4,1
+773,arm,minor lacerations,injured,female,snorkeling,provoked,enticed shark,hammerhead shark,2002,12,1
+774,thigh,abrasion,injured,male,diving,unprovoked,NA,wobbegong,2002,12,1
+775,torso,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,2002,12,1
+775,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,2002,12,1
+776,leg,minor lacerations,injured,male,swimming,unprovoked,NA,wobbegong,2003,1,1
+778,foot,minor lacerations,injured,male,wading,unprovoked,NA,wobbegong,2003,2,1
+779,leg,major lacerations,fatal,male,swimming,unprovoked,NA,bull shark,2003,2,1
+780,foot,other: teeth marks,injured,male,boarding,unprovoked,NA,whaler shark,2003,3,1
+781,torso,other: teeth marks,injured,male,diving,provoked,enticed shark,wobbegong,2003,3,1
+781,pelvic region,other: teeth marks,injured,male,diving,provoked,enticed shark,wobbegong,2003,3,1
+783,foot,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2003,10,1
+784,foot,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2003,10,1
+785,thigh,abrasion,injured,male,swimming,provoked,victim intentionally moved into immediate proximity of shark,wobbegong,2003,11,1
+786,leg,abrasion,injured,male,swimming,provoked,physical contact,wobbegong,2003,11,1
+786,hand,abrasion,injured,male,swimming,provoked,physical contact,wobbegong,2003,11,1
+787,leg,other: teeth marks,injured,male,spearfishing,provoked,NA,wobbegong,2003,12,1
+789,torso,other: teeth marks,injured,male,swimming,unprovoked,NA,wobbegong,2004,1,1
+789,pelvic region,other: teeth marks,injured,male,swimming,unprovoked,NA,wobbegong,2004,1,1
+791,calf,other: teeth marks,injured,male,swimming,unprovoked,NA,wobbegong,2004,1,1
+792,torso,other: teeth marks,injured,female,swimming,unprovoked,NA,wobbegong,2004,1,1
+792,pelvic region,other: teeth marks,injured,female,swimming,unprovoked,NA,wobbegong,2004,1,1
+793,leg,major lacerations,injured,male,spearfishing,provoked,NA,white shark,2004,1,1
+795,foot,abrasion,injured,male,spearfishing,provoked,NA,blind shark,2004,2,1
+796,calf,other: teeth marks,injured,female,snorkeling,unprovoked,NA,wobbegong,2004,2,1
+797,leg,other: teeth marks,injured,male,snorkeling,unprovoked,NA,wobbegong,2004,2,1
+798,leg,other: teeth marks,injured,male,spearfishing,provoked,NA,bronze whaler shark,2004,3,1
+799,arm,other: teeth marks,injured,male,diving,unprovoked,NA,wobbegong,2004,4,1
+799,hand,other: teeth marks,injured,male,diving,unprovoked,NA,wobbegong,2004,4,1
+800,thigh,other: teeth marks,injured,male,snorkeling,unprovoked,NA,wobbegong,2004,4,1
+802,foot,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2004,6,1
+803,calf,other: teeth marks,injured,male,diving,unprovoked,NA,wobbegong,2004,7,1
+804,leg,major lacerations,fatal,male,boarding,unprovoked,NA,white shark,2004,7,2
+804,pelvic region,major lacerations,fatal,male,boarding,unprovoked,NA,white shark,2004,7,2
+805,foot,other: teeth marks,injured,male,spearfishing,provoked,NA,grey nurse shark,2004,8,1
+808,foot,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2004,10,1
+809,arm,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2004,11,1
+809,hand,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2004,11,1
+810,thigh,major lacerations,fatal,male,spearfishing,provoked,NA,tiger shark,2004,12,1
+811,torso,NA,fatal,male,boarding,unprovoked,NA,white shark,2004,12,1
+813,arm,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,2005,2,1
+813,hand,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,2005,2,1
+815,torso,NA,fatal,male,snorkeling,unprovoked,NA,white shark,2005,3,1
+816,head,other: teeth marks,injured,male,spearfishing,provoked,NA,whaler shark,2005,4,1
+818,arm,minor lacerations,injured,male,spearfishing,provoked,NA,blacktip reef shark,2005,5,2
+818,hand,minor lacerations,injured,male,spearfishing,provoked,NA,blacktip reef shark,2005,5,2
+819,torso,NA,fatal,male,diving,unprovoked,NA,white shark,2005,8,1
+821,foot,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2005,9,1
+823,arm,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2005,9,1
+823,leg,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2005,9,1
+824,arm,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2005,9,1
+824,leg,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2005,9,1
+825,calf,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2005,11,1
+827,arm,major lacerations,injured,male,spearfishing,provoked,NA,whitetip reef shark,2005,12,2
+828,leg,major lacerations,fatal,female,swimming,unprovoked,NA,bull shark,2006,1,1
+828,hand,major lacerations,fatal,female,swimming,unprovoked,NA,bull shark,2006,1,1
+829,arm,minor lacerations,injured,male,spearfishing,provoked,enticed shark,white shark,2006,1,1
+830,foot,minor lacerations,injured,male,wading,unprovoked,NA,wobbegong,2006,2,1
+832,foot,other: teeth marks,injured,male,boarding,unprovoked,NA,wobbegong,2006,4,1
+833,torso,minor lacerations,injured,male,diving,provoked,physical contact,wobbegong,2006,5,1
+835,leg,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2006,12,1
+837,leg,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2006,12,1
+839,head,minor lacerations,injured,male,diving,provoked,enticed shark,white shark,2007,1,1
+839,torso,minor lacerations,injured,male,diving,provoked,enticed shark,white shark,2007,1,1
+840,foot,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2007,2,1
+841,arm,minor lacerations,injured,female,boarding,unprovoked,NA,white shark,2007,3,1
+841,hand,minor lacerations,injured,female,boarding,unprovoked,NA,white shark,2007,3,1
+842,leg,major lacerations,injured,female,swimming,unprovoked,NA,bull shark,2007,3,1
+842,foot,major lacerations,injured,female,swimming,unprovoked,NA,bull shark,2007,3,1
+843,foot,minor lacerations,injured,female,swimming,unprovoked,NA,NA,2007,4,1
+844,foot,major lacerations,injured,female,swimming,provoked,enticed shark,whitetip reef shark,2007,5,1
+845,leg,major lacerations,injured,male,boarding,unprovoked,NA,bull shark,2007,6,1
+845,foot,major lacerations,injured,male,boarding,unprovoked,NA,bull shark,2007,6,1
+846,thigh,other: teeth marks,injured,male,diving,unprovoked,NA,wobbegong,2007,7,1
+848,calf,minor lacerations,injured,male,swimming,provoked,NA,wobbegong,2007,7,1
+849,calf,major lacerations,injured,male,spearfishing,provoked,NA,whaler shark,2007,10,1
+850,arm,minor lacerations,injured,female,boarding,unprovoked,NA,white shark,2007,10,1
+850,hand,minor lacerations,injured,female,boarding,unprovoked,NA,white shark,2007,10,1
+852,leg,minor lacerations,injured,male,surfing,unprovoked,NA,wobbegong,2007,12,1
+852,foot,minor lacerations,injured,male,surfing,unprovoked,NA,wobbegong,2007,12,1
+853,arm,minor lacerations,injured,male,swimming,unprovoked,NA,whaler shark,2007,12,1
+853,hand,minor lacerations,injured,male,swimming,unprovoked,NA,whaler shark,2007,12,1
+854,torso,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2007,12,1
+854,pelvic region,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2007,12,1
+856,thigh,other: teeth marks,injured,male,diving,unprovoked,NA,wobbegong,2008,1,1
+857,calf,other: teeth marks,injured,male,swimming,unprovoked,NA,wobbegong,2008,1,1
+858,foot,minor lacerations,injured,female,swimming,unprovoked,NA,wobbegong,2008,2,1
+859,thigh,other: teeth marks,injured,male,wading,unprovoked,NA,wobbegong,2008,4,1
+860,thigh,major lacerations,fatal,male,boarding,unprovoked,NA,bull shark,2008,4,1
+860,calf,major lacerations,fatal,male,boarding,unprovoked,NA,bull shark,2008,4,1
+861,calf,surface wound,injured,female,swimming,provoked,physical contact,wobbegong,2008,4,1
+861,thigh,surface wound,injured,female,swimming,provoked,physical contact,wobbegong,2008,4,1
+861,pelvic region,surface wound,injured,female,swimming,provoked,physical contact,wobbegong,2008,4,1
+862,buttock and back,lacerations,injured,male,surfing,unprovoked,NA,tiger shark,2008,4,1
+863,calf,major lacerations,injured,male,swimming,unprovoked,NA,white shark,2008,5,1
+870,leg,major lacerations,injured,male,spearfishing,provoked,NA,dusky shark,2009,1,1
+871,calf,minor lacerations,injured,male,diving,provoked,enticed shark,grey reef shark,2009,1,10
+872,leg,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2009,1,1
+873,leg,major lacerations,injured,female,boarding,unprovoked,NA,white shark,2009,1,1
+874,arm,minor lacerations,injured,male,swimming,unprovoked,NA,unknown,2009,1,1
+874,hand,minor lacerations,injured,male,swimming,unprovoked,NA,unknown,2009,1,1
+876,leg,major lacerations,injured,male,diving,unprovoked,NA,bull shark,2009,2,1
+876,hand,major lacerations,injured,male,diving,unprovoked,NA,bull shark,2009,2,1
+878,arm,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2009,2,1
+878,hand,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2009,2,1
+880,leg,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2009,3,1
+882,leg,minor lacerations,injured,male,diving,unprovoked,NA,wobbegong,2009,3,1
+883,calf,other: teeth marks,injured,male,boarding,unprovoked,NA,white shark,2009,3,1
+883,foot,other: teeth marks,injured,male,boarding,unprovoked,NA,white shark,2009,3,1
+884,leg,minor lacerations,injured,male,swimming,provoked,physical contact,wobbegong,2009,3,1
+886,foot,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2009,6,1
+887,arm,other: teeth marks,injured,male,boarding,unprovoked,NA,whaler shark,2009,7,1
+887,hand,other: teeth marks,injured,male,boarding,unprovoked,NA,whaler shark,2009,7,1
+889,thigh,other: teeth marks,injured,male,boarding,unprovoked,NA,whaler shark,2009,9,1
+892,leg,minor lacerations,injured,male,spearfishing,provoked,enticed shark,white shark,2009,11,1
+892,hand,minor lacerations,injured,male,spearfishing,provoked,enticed shark,white shark,2009,11,1
+893,arm,minor lacerations,injured,male,spearfishing,provoked,NA,whaler shark,2009,12,1
+894,foot,other: teeth marks,injured,male,wading,provoked,physical contact,wobbegong,2009,12,1
+896,foot,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2009,12,1
+899,arm,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2010,1,1
+899,hand,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2010,1,1
+900,leg,other: teeth marks,injured,female,snorkeling,unprovoked,NA,whitetip reef shark,2010,1,1
+902,torso,major lacerations,injured,female,snorkeling,unprovoked,NA,bull shark,2010,2,1
+902,pelvic region,major lacerations,injured,female,snorkeling,unprovoked,NA,bull shark,2010,2,1
+903,calf,other: teeth marks,injured,male,wading,unprovoked,NA,wobbegong,2010,2,1
+904,calf,other: teeth marks,injured,male,boarding,unprovoked,NA,bull shark,2010,5,1
+905,leg,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2010,6,1
+906,foot,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2010,8,1
+907,leg,major lacerations,fatal,male,boarding,unprovoked,NA,white shark,2010,8,1
+908,foot,minor lacerations,injured,male,boarding,unprovoked,NA,bull shark,2010,9,1
+909,calf,other: teeth marks,injured,male,boarding,unprovoked,NA,white shark,2010,10,1
+910,foot,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2010,10,1
+911,thigh,major lacerations,injured,female,snorkeling,unprovoked,NA,white shark,2010,10,1
+913,arm,minor lacerations,injured,male,snorkeling,unprovoked,NA,whaler shark,2011,2,1
+914,head,major lacerations,injured,female,boarding,unprovoked,NA,white shark,2011,3,1
+914,shoulder,major lacerations,injured,female,boarding,unprovoked,NA,white shark,2011,3,1
+915,arm,major lacerations,injured,male,boarding,unprovoked,NA,bull shark,2011,3,1
+916,foot,major lacerations,injured,male,fishing,provoked,enticed shark,whaler shark,2011,4,1
+917,thigh,other: teeth marks,injured,female,diving,provoked,physical contact,wobbegong,2011,5,1
+918,torso,major lacerations,fatal,male,swimming,unprovoked,NA,tiger shark,2011,8,NA
+919,leg,major lacerations,fatal,male,boarding,unprovoked,NA,white shark,2011,9,1
+923,foot,other: teeth marks,injured,male,swimming,provoked,NA,wobbegong,2011,11,1
+924,torso,surface wound,injured,male,boarding,unprovoked,NA,whaler shark,2011,12,1
+924,shoulder,surface wound,injured,male,boarding,unprovoked,NA,whaler shark,2011,12,1
+925,foot,minor lacerations,injured,male,boarding,provoked,physical contact,wobbegong,2011,12,1
+926,thigh,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2011,12,1
+927,arm,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2012,1,1
+929,thigh,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2012,1,1
+930,arm,minor lacerations,injured,male,snorkeling,unprovoked,NA,tiger shark,2012,1,1
+932,foot,other: teeth marks,injured,male,fishing,provoked,enticed shark,wobbegong,2012,2,1
+934,foot,minor lacerations,injured,male,boarding,provoked,physical contact,bull shark,2012,3,1
+936,torso,major lacerations,fatal,male,diving,unprovoked,NA,white shark,2012,3,1
+937,thigh,other: teeth marks,injured,male,boating,unprovoked,NA,white shark,2012,4,1
+938,arm,minor lacerations,injured,male,diving,provoked,physical contact,wobbegong,2012,5,1
+938,hand,minor lacerations,injured,male,diving,provoked,physical contact,wobbegong,2012,5,1
+940,leg,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2012,6,1
+941,leg,abrasion,injured,male,boarding,unprovoked,NA,white shark,2012,6,1
+943,arm,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2012,7,1
+943,shoulder,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2012,7,1
+945,torso,major lacerations,injured,male,boarding,unprovoked,NA,tiger shark,2012,8,1
+947,thigh,major lacerations,injured,male,boarding,unprovoked,NA,bull shark,2012,12,1
+948,leg,minor lacerations,injured,male,spearfishing,provoked,NA,grey nurse shark,2012,12,1
+950,leg,minor lacerations,injured,male,spearfishing,provoked,NA,whaler shark,2013,1,1
+951,torso,minor lacerations,injured,male,boarding,unprovoked,NA,tiger shark,2013,1,1
+951,shoulder,minor lacerations,injured,male,boarding,unprovoked,NA,tiger shark,2013,1,1
+952,arm,minor lacerations,injured,male,spearfishing,provoked,enticed shark,bronze whaler shark,2013,3,1
+952,hand,minor lacerations,injured,male,spearfishing,provoked,enticed shark,bronze whaler shark,2013,3,1
+953,leg,other: teeth marks,injured,female,swimming,provoked,NA,wobbegong,2013,4,1
+955,foot,other: teeth marks,injured,male,swimming,provoked,physical contact,wobbegong,2013,5,1
+957,arm,minor lacerations,injured,male,swimming,unprovoked,NA,white shark,2013,7,1
+957,hand,minor lacerations,injured,male,swimming,unprovoked,NA,white shark,2013,7,1
+958,foot,minor lacerations,injured,male,boarding,provoked,physical contact,wobbegong,2013,10,1
+959,arm,minor lacerations,injured,female,snorkeling,unprovoked,NA,grey reef shark,2013,10,1
+960,head,major lacerations,injured,male,diving,provoked,NA,white shark,2013,10,1
+960,shoulder,major lacerations,injured,male,diving,provoked,NA,white shark,2013,10,1
+961,leg,major lacerations,fatal,male,boarding,unprovoked,NA,tiger shark,2013,11,1
+962,arm,major lacerations,fatal,male,boarding,unprovoked,NA,white shark,2013,11,1
+962,torso,major lacerations,fatal,male,boarding,unprovoked,NA,white shark,2013,11,1
+962,leg,major lacerations,fatal,male,boarding,unprovoked,NA,white shark,2013,11,1
+963,leg,surface wound,injured,female,diving,unprovoked,NA,wobbegong,2013,12,1
+964,leg,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2013,12,1
+968,foot,minor lacerations,injured,male,swimming,provoked,victim intentionally moved into immediate proximity of shark,wobbegong,2014,3,1
+970,arm,minor lacerations,injured,male,spearfishing,provoked,NA,whaler shark,2014,4,1
+970,hand,minor lacerations,injured,male,spearfishing,provoked,NA,whaler shark,2014,4,1
+972,thigh,major lacerations,injured,female,swimming,unprovoked,NA,bull shark,2014,5,1
+973,torso,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2014,6,1
+974,foot,minor lacerations,injured,male,boarding,provoked,physical contact,wobbegong,2014,6,1
+975,leg,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2014,6,1
+977,head,major lacerations,injured,male,spearfishing,provoked,NA,whaler shark,2014,8,1
+978,thigh,major lacerations,fatal,male,snorkeling,unprovoked,NA,white shark,2014,9,1
+979,arm,minor lacerations,injured,female,swimming,unprovoked,NA,wobbegong,2014,9,1
+979,hand,minor lacerations,injured,female,swimming,unprovoked,NA,wobbegong,2014,9,1
+980,foot,minor lacerations,injured,female,boarding,provoked,physical contact,wobbegong,2014,10,1
+981,foot,minor lacerations,injured,male,boarding,provoked,physical contact,wobbegong,2014,10,1
+982,arm,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2014,10,1
+982,leg,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2014,10,1
+983,foot,punctures,injured,male,swimming,provoked,physical contact,wobbegong,2014,11,1
+984,thigh,other: teeth marks,injured,male,snorkeling,provoked,enticed shark,wobbegong,2014,11,1
+985,thigh,minor punctures,injured,female,swimming,unprovoked,NA,wobbegong,2014,11,1
+986,leg,other: teeth marks,injured,male,boarding,unprovoked,NA,bronze whaler shark,2014,11,1
+987,leg,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2014,12,1
+987,ankle,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2014,12,1
+988,leg,major lacerations,fatal,male,spearfishing,provoked,NA,white shark,2014,12,1
+989,arm,major lacerations,fatal,male,spearfishing,provoked,NA,tiger shark,2014,12,1
+989,leg,major lacerations,fatal,male,spearfishing,provoked,NA,tiger shark,2014,12,1
+991,foot,minor lacerations,injured,male,wading,provoked,physical contact,wobbegong,2015,1,1
+994,hand,minor lacerations,injured,male,spearfishing,provoked,NA,bronze whaler shark,2015,1,1
+995,torso,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2015,2,1
+995,pelvic region,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2015,2,1
+996,leg,major lacerations,fatal,male,boarding,unprovoked,NA,white shark,2015,2,1
+997,leg,minor lacerations,injured,male,swimming,unprovoked,NA,wobbegong,2015,2,1
+998,leg,minor lacerations,injured,female,swimming,provoked,enticed shark,galapagos shark,2015,3,1
+999,leg,minor lacerations,injured,male,swimming,provoked,enticed shark,galapagos shark,2015,4,1
+1000,foot,minor lacerations,injured,male,boarding,provoked,physical contact,wobbegong,2015,4,1
+1001,leg,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2015,4,1
+1002,arm,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2015,5,1
+1002,hand,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2015,5,1
+1003,head,surface wound,injured,female,boarding,unprovoked,NA,white shark,2015,6,1
+1003,hand,surface wound,injured,female,boarding,unprovoked,NA,white shark,2015,6,1
+1004,arm,minor lacerations,injured,male,swimming,provoked,physical contact,wobbegong,2015,6,1
+1006,foot,minor lacerations,injured,male,spearfishing,provoked,NA,tiger shark,2015,6,1
+1008,torso,major lacerations,fatal,male,diving,provoked,enticed shark,white shark,2015,7,1
+1008,pelvic region,major lacerations,fatal,male,diving,provoked,enticed shark,white shark,2015,7,1
+1010,leg,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2015,7,1
+1010,hand,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2015,7,1
+1012,arm,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2015,7,1
+1012,hand,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2015,7,1
+1013,arm,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2015,7,1
+1013,hand,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2015,7,1
+1014,leg,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2015,7,1
+1015,thigh,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2015,8,1
+1017,arm,minor lacerations,injured,male,boarding,provoked,NA,NA,2015,9,1
+1017,hand,minor lacerations,injured,male,boarding,provoked,NA,NA,2015,9,1
+1018,foot,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2015,9,1
+1019,leg,major lacerations,injured,female,snorkeling,unprovoked,NA,NA,2015,9,1
+1020,arm,minor lacerations,injured,male,spearfishing,provoked,NA,white shark,2015,10,1
+1020,torso,minor lacerations,injured,male,spearfishing,provoked,NA,white shark,2015,10,1
+1020,hand,minor lacerations,injured,male,spearfishing,provoked,NA,white shark,2015,10,1
+1020,shoulder,minor lacerations,injured,male,spearfishing,provoked,NA,white shark,2015,10,1
+1021,foot,minor lacerations,injured,male,boarding,unprovoked,NA,grey nurse shark,2015,10,1
+1022,thigh,major lacerations,injured,male,boarding,unprovoked,NA,bull shark,2015,11,1
+1023,foot,major lacerations,injured,male,boarding,provoked,victim intentionally moved into immediate proximity of shark,wobbegong,2016,1,1
+1024,calf,major lacerations,injured,male,swimming,unprovoked,NA,blacktip reef shark,2016,1,1
+1025,arm,major lacerations,injured,male,spearfishing,provoked,NA,tiger shark,2016,1,1
+1025,leg,major lacerations,injured,male,spearfishing,provoked,NA,tiger shark,2016,1,1
+1027,arm,minor lacerations,injured,male,spearfishing,provoked,NA,wobbegong,2016,2,1
+1032,leg,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2016,3,1
+1033,foot,minor lacerations,injured,male,swimming,provoked,physical contact,wobbegong,2016,4,1
+1034,leg,major lacerations,fatal,male,boarding,unprovoked,NA,white shark,2016,5,1
+1043,hand,minor lacerations,injured,male,NA,unprovoked,NA,NA,2016,9,1
+1043,chest,minor lacerations,injured,male,NA,unprovoked,NA,NA,2016,9,1
+1045,leg,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2016,9,1
+1047,leg,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2016,10,1
+1047,torso,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2016,10,1
+1048,leg,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2016,10,1
+1049,leg,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2016,10,1
+1050,arm,minor lacerations,injured,male,swimming,provoked,physical contact,lemon shark,2016,10,1
+1051,arm,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2016,12,1
+1051,foot,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2016,12,1
+1053,torso,minor lacerations,injured,female,snorkeling,unprovoked,NA,whaler shark,2016,12,NA
+1053,pelvic region,minor lacerations,injured,female,snorkeling,unprovoked,NA,whaler shark,2016,12,NA
+1054,foot,minor lacerations,injured,male,snorkeling,unprovoked,NA,unknown,2016,12,NA
+1055,hand,major lacerations,injured,male,snorkeling,unprovoked,NA,whaler shark,2017,1,NA
+1055,arm,major lacerations,injured,male,snorkeling,unprovoked,NA,whaler shark,2017,1,NA
+1055,torso,major lacerations,injured,male,snorkeling,unprovoked,NA,whaler shark,2017,1,NA
+1056,foot,minor lacerations,injured,male,swimming,provoked,physical contact,wobbegong,2017,1,NA
+1057,hand,minor lacerations,injured,male,swimming,unprovoked,NA,NA,2017,1,1
+1060,leg,major lacerations,injured,male,snorkeling,unprovoked,NA,tiger shark,2017,2,NA
+1061,hand,minor lacerations,injured,female,snorkeling,unprovoked,NA,bull shark,2017,2,1
+1062,torso,minor lacerations,injured,male,boarding,unprovoked,NA,NA,2017,3,1
+1062,pelvic region,minor lacerations,injured,male,boarding,unprovoked,NA,NA,2017,3,1
+1064,foot,minor lacerations,injured,male,boarding,provoked,jumped on shark by accident,grey nurse shark,2017,4,1
+1065,leg,major lacerations,fatal,female,boarding,unprovoked,NA,white shark,2017,4,1
+1068,pelvic region,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2017,8,1
+1071,leg,NA,injured,male,swimming,unprovoked,NA,whaler shark,2017,9,1
+1073,foot,minor lacerations,injured,male,boarding,provoked,NA,wobbegong,2017,10,1
+1074,arm,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2017,11,1
+1078,foot,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2018,1,NA
+1081,leg,minor lacerations,injured,male,wading,unprovoked,NA,whaler shark,2018,2,1
+1081,foot,minor lacerations,injured,male,wading,unprovoked,NA,whaler shark,2018,2,1
+1082,calf,minor lacerations,injured,female,swimming,unprovoked,NA,wobbegong,2018,2,1
+1083,leg,minor lacerations,injured,male,snorkeling,provoked,NA,wobbegong,2018,2,NA
+1084,leg,major lacerations,injured,female,swimming,unprovoked,NA,white shark,2018,2,1
+1086,foot,minor lacerations,injured,male,boarding,unprovoked,NA,bronze whaler shark,2018,3,1
+1087,thigh,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2018,4,1
+1088,calf,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2018,4,1
+1091,calf,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2018,6,1
+1091,foot,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2018,6,1
+1095,arm,lacerations,injured,male,spearfishing,provoked,spearfishing,bull shark,2018,9,1
+1095,leg,lacerations,injured,male,spearfishing,provoked,spearfishing,bull shark,2018,9,1
+1097,leg,NA,fatal,male,boarding,unprovoked,NA,NA,2018,11,1
+1097,arm,NA,fatal,male,boarding,unprovoked,NA,NA,2018,11,1
+1098,foot,punctures,injured,male,boarding,unprovoked,NA,wobbegong,2018,11,1
+1099,thigh,minor lacerations,injured,male,boarding,unprovoked,NA,white shark,2018,11,1
+1101,leg,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2018,11,1
+1101,hand,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2018,11,1
+1102,arm,major lacerations,injured,male,spearfishing,provoked,NA,whaler shark,2018,11,1
+1102,leg,major lacerations,injured,male,spearfishing,provoked,NA,whaler shark,2018,11,1
+1103,foot,minor lacerations,injured,male,boarding,unprovoked,NA,grey nurse shark,2018,11,1
+1105,foot,minor lacerations,injured,male,swimming,provoked,NA,wobbegong,2018,12,1
+1106,foot,minor lacerations,injured,female,swimming,unprovoked,NA,wobbegong,2019,1,1
+1110,leg,major lacerations,injured,male,boarding,unprovoked,NA,white shark,2019,2,1
+1111,thigh,major lacerations,injured,male,snorkeling,unprovoked,NA,grey reef shark,2019,3,1
+1111,pelvic region,major lacerations,injured,male,snorkeling,unprovoked,NA,grey reef shark,2019,3,1
+1112,arm,minor lacerations,injured,male,spearfishing,provoked,NA,grey nurse shark,2019,4,1
+1113,calf,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,2019,5,1
+1113,foot,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,2019,5,1
+1116,leg,major lacerations,injured,female,snorkeling,provoked,NA,tiger shark,2019,7,2
+1117,leg,major lacerations,injured,male,swimming,unprovoked,NA,grey nurse shark,2019,7,1
+1117,torso,major lacerations,injured,male,swimming,unprovoked,NA,grey nurse shark,2019,7,1
+1118,arm,minor lacerations,injured,male,boarding,unprovoked,NA,bull shark,2019,7,1
+1119,leg,major lacerations,injured,male,surfing,unprovoked,NA,bull shark,2019,7,1
+1119,thigh,major lacerations,injured,male,surfing,unprovoked,NA,bull shark,2019,7,1
+1123,leg,lacerations,injured,male,swimming,unprovoked,NA,reef shark,2019,10,1
+1127,foot,minor lacerations,injured,male,snorkeling,unprovoked,NA,NA,2019,11,NA
+1129,foot,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2019,12,1
+1134,foot,minor lacerations,injured,male,boarding,unprovoked,NA,NA,2020,1,1
+1136,head,minor lacerations,injured,female,swimming,unprovoked,NA,lemon shark,2020,2,1
+1136,torso,minor lacerations,injured,female,swimming,unprovoked,NA,lemon shark,2020,2,1
+1138,arm,NA,fatal,male,swimming,unprovoked,NA,NA,2020,4,1
+1138,leg,NA,fatal,male,swimming,unprovoked,NA,NA,2020,4,1
+1138,torso,NA,fatal,male,swimming,unprovoked,NA,NA,2020,4,1
+1140,foot,minor lacerations,injured,female,swimming,unprovoked,NA,wobbegong,2020,4,1
+1141,leg,minor lacerations,injured,male,boarding,unprovoked,NA,whaler shark,2020,5,1
+1143,thigh,NA,fatal,male,boarding,unprovoked,NA,white shark,2020,6,1
+1148,leg,NA,fatal,male,snorkeling,provoked,NA,whaler shark,2020,7,1
+1148,foot,NA,fatal,male,snorkeling,provoked,NA,whaler shark,2020,7,1
+1151,leg,major lacerations,injured,female,swimming,unprovoked,NA,whaler shark,2020,7,1
+1151,foot,major lacerations,injured,female,swimming,unprovoked,NA,whaler shark,2020,7,1
+1153,arm,major lacerations,injured,male,fishing,provoked,NA,white shark,2020,7,1
+1153,torso,major lacerations,injured,male,fishing,provoked,NA,white shark,2020,7,1
+1153,head,major lacerations,injured,male,fishing,provoked,NA,white shark,2020,7,1
+1154,leg,major lacerations,injured,female,boarding,unprovoked,NA,white shark,2020,8,1
+1157,leg,minor lacerations,uninjured,male,wading,unprovoked,NA,whaler shark,2020,9,1
+1158,leg,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2020,9,1
+1160,leg,minor lacerations,injured,male,scuba,unprovoked,NA,white shark,2020,10,1
+1162,leg,major lacerations,injured,male,spearfishing,provoked,NA,bull shark,2020,10,1
+1163,hand,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2020,11,1
+1163,foot,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2020,11,1
+1171,foot,minor lacerations,injured,female,swimming,unprovoked,NA,wobbegong,2021,1,1
+1177,torso,major lacerations,injured,female,swimming,unprovoked,NA,grey nurse shark,2021,3,1
+1177,pelvic region,major lacerations,injured,female,swimming,unprovoked,NA,grey nurse shark,2021,3,1
+1180,calf,minor lacerations,injured,male,spearfishing,provoked,enticed shark,bull shark,2021,3,1
+1181,foot,NA,injured,male,swimming,unprovoked,NA,blacktip reef shark,2021,4,1
+1183,arm,minor lacerations,injured,male,spearfishing,provoked,enticed shark,tiger shark,2021,5,1
+1183,hand,minor lacerations,injured,male,spearfishing,provoked,enticed shark,tiger shark,2021,5,1
+1184,foot,NA,injured,male,snorkeling,unprovoked,NA,tiger shark,2021,6,1
+1185,calf,minor lacerations,injured,male,spearfishing,provoked,enticed shark,white shark,2021,6,1
+1185,foot,minor lacerations,injured,male,spearfishing,provoked,enticed shark,white shark,2021,6,1
+1186,arm,NA,injured,male,boarding,unprovoked,NA,white shark,2021,7,1
+1189,leg,minor lacerations,injured,male,boating,provoked,victim intentionally moved into immediate proximity of shark,lemon shark,2021,7,1
+1189,pelvic region,minor lacerations,injured,male,boating,provoked,victim intentionally moved into immediate proximity of shark,lemon shark,2021,7,1
+1190,arm,NA,fatal,male,boarding,unprovoked,NA,white shark,2021,9,1
+1191,foot,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2021,9,1
+1192,foot,minor lacerations,injured,male,boarding,unprovoked,NA,wobbegong,2021,10,1
+1193,leg,minor lacerations,injured,male,swimming,unprovoked,NA,bull shark,2021,10,1
+1195,torso,minor lacerations,injured,male,swimming,unprovoked,NA,unknown,2021,12,NA
+1196,leg,minor lacerations,injured,female,boarding,unprovoked,NA,unknown,2021,12,NA
+1196,hand,minor lacerations,injured,female,boarding,unprovoked,NA,unknown,2021,12,NA
+1197,leg,major lacerations,injured,male,spearfishing,provoked,enticed shark,bull shark,2021,12,1
+1198,leg,minor lacerations,injured,female,swimming,unprovoked,NA,whaler shark,2022,1,1
+1198,thigh,minor lacerations,injured,female,swimming,unprovoked,NA,whaler shark,2022,1,1
+1199,leg,NA,injured,NA,NA,unprovoked,NA,wobbegong,2022,1,1
+1200,leg,minor lacerations,injured,male,snorkeling,unprovoked,NA,wobbegong,2022,1,1
+1201,foot,minor lacerations,injured,male,swimming,unprovoked,NA,wobbegong,2022,1,NA
+1202,torso,major lacerations,injured,female,floating,unprovoked,NA,white shark,2022,2,1
+1202,leg,major lacerations,injured,female,floating,unprovoked,NA,white shark,2022,2,1
+1203,torso,fata,fatal,male,swimming,unprovoked,NA,white shark,2022,2,1
+1204,leg,major lacerations,injured,NA,floating,unprovoked,NA,tiger shark,2022,2,1
+1208,leg,3 lacerations on lower calf muscle,injured,male,wading,unprovoked,NA,wobbegong,2022,3,1
+1209,leg,major lacerations,injured,male,spearfishing,provoked,NA,broadnose sevengill shark,2022,4,1
+1214,leg,major lacerations,injured,male,spearfishing,provoked,speared fish on weightbelt,white shark,2022,8,1
+1216,arm,minor lacerations,injured,male,surfing,unprovoked,NA,whaler shark,2022,8,1
+1216,hand,minor lacerations,injured,male,surfing,unprovoked,NA,whaler shark,2022,8,1
+1217,leg,minor lacerations,injured,male,surfing,unprovoked,NA,unknown,2022,10,1
+1218,arm,minor lacerations,injured,male,spearfishing,provoked,spearfishing,bull shark,2022,10,1
+1218,hand,minor lacerations,injured,male,spearfishing,provoked,spearfishing,bull shark,2022,10,1
+1218,shoulder,minor lacerations,injured,male,spearfishing,provoked,spearfishing,bull shark,2022,10,1
+1219,foot,minor lacerations,injured,female,swimming,unprovoked,NA,wobbegong,2022,10,1
+1221,leg,lacerations,injured,male,swimming,unprovoked,NA,white shark,2022,12,NA
+1223,chest,minor lacerations,injured,male,spearfishing,provoked,NA,NA,2023,1,1
+1224,leg,major lacerations,fatal,female,swimming,unprovoked,NA,bull shark,2023,2,1
+1227,leg,major lacerations,injured,male,wading,unprovoked,NA,lemon shark,2023,3,1
+1229,arm,major lacerations,injured,male,surfing,unprovoked,NA,Australian blacktip or common blacktip,2023,4,1
+1230,leg,major lacerations,injured,male,snorkeling,unprovoked,NA,NA,2023,4,1
+1237,leg,major lacerations,injured,male,surfing,unprovoked,NA,white shark,2023,7,1
+1238,leg,lacerations,injured,male,swimming,unprovoked,NA,wobbegong,2023,7,1
+1239,leg,major lacerations,injured,male,surfing,unprovoked,NA,white shark,2023,8,1
+1241,leg,fatal,fatal,male,surfing,unprovoked,NA,white shark,2023,10,1
+1243,head,major lacerations,injured,female,snorkeling,unprovoked,NA,white shark,2023,11,1
+1244,leg,major lacerations,injured,female,swimming,unprovoked,NA,white shark,2023,10,1
+1245,arm,NA,injured,NA,diving,provoked,NA,unknown,2023,11,1
+1246,leg,minor lacerations,injured,female,surfing,unprovoked,NA,wobbegong,2023,11,1
+1247,leg,major lacerations,injured,male,swimming,unprovoked,NA,bull shark,2023,12,1
+1248,leg,major lacerations,injured,male,windsurfing,unprovoked,NA,bronze whaler shark,2023,12,1
+1249,leg,lacerations,injured,male,surfing,unprovoked,NA,white shark,2023,12,1
+1251,leg,lacerations,injured,male,surfing,unprovoked,NA,white shark,2024,1,1
+1252,foot,minor lacerations,injured,male,wading,unprovoked,NA,wobbegong,2024,1,1
+1253,leg,major lacerations,injured,female,swimming,unprovoked,NA,bull shark,2024,1,1
+1254,leg,lacerations,injured,female,wading,unprovoked,NA,bull shark,2024,2,1
+1255,torso,major lacerations,injured,female,swimming,unprovoked,NA,tiger shark,2024,3,1
+1256,leg,minor lacerations,injured,male,fishing,provoked,fishing,white shark,2024,4,1
+1257,foot,major lacerations,injured,male,surfing,unprovoked,NA,tiger shark,2024,4,1
+1262,leg,"puncture, lacerations",injured,male,surfing,unprovoked,NA,NA,2024,7,1
+1263,leg,severed leg,injured,male,surfing,unprovoked,NA,white shark,2024,7,1
+1265,abdomen,lacerations,injured,female,scuba,unprovoked,NA,wobbegong,2024,10,1
+1267,arm,lacerations,injured,male,spearfishing,provoked,spearfishing,unknown,2024,12,1
+1268,leg,"puncture, lacerations",injured,male,surfing,unprovoked,NA,NA,2024,12,1
+1269,neck,fatal,fatal,male,spearfishing,provoked,spearfishing,NA,2024,12,1
+1273,abdomen,NA,injured,male,snorkeling,unprovoked,NA,whaler shark,2025,2,1
+1275,calf,NA,injured,male,swimming,unprovoked,NA,wobbegong,2025,2,1
+1284,leg,lacerations,injured,male,swimming,unprovoked,NA,wobbegong,2025,4,1
+1285,leg,lacerations,injured,male,swimming,unprovoked,NA,white shark,2025,5,1
+1286,leg,lacerations,injured,male,surfing,unprovoked,NA,whaler shark,2025,6,1
+1287,leg,minor scratches,injured,male,surfing,unprovoked,NA,white shark,2025,8,1
+1289,leg,fatal,fatal,male,surfing,unprovoked,NA,white shark,2025,9,1
+1290,leg,lacerations,injured,male,surfing,unprovoked,NA,bronze whaler shark,2025,10,1
+1291,chest,lacerations,injured,male,spearfishing,provoked,NA,NA,2025,10,1
+1293,leg,fatal,fatal,female,swimming,unprovoked,NA,bull shark,2025,11,1
+1294,leg,severe lacerations,injured,male,swimming,unprovoked,NA,bull shark,2025,11,1
+1295,leg,"severe lacerations, blood loss, died in hospital",fatal,male,swimming,unprovoked,NA,bull shark,2026,1,1
+1297,calf,severe lacerations,injured,male,surfing,unprovoked,NA,bull shark,2026,1,1
+1298,chest,minor wound,injured,male,surfing,unprovoked,NA,bull shark,2026,1,1

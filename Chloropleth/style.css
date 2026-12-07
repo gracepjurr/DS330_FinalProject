@@ -1,0 +1,140 @@
+/* ---- MAIN VISUALIZATION LAYOUT ---- */
+
+.visualization-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* ---- FILTER PANEL ---- */
+
+.filter-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    flex: 0 0 240px;
+    padding: 18px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #f7f7f7;
+    box-sizing: border-box;
+}
+
+.filter-panel h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.filter-panel label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.filter-panel select,
+.filter-panel button {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+}
+
+.filter-panel button {
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* ---- CHOROPLETH DISPLAY ---- */
+
+.choropleth-display {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Incident count */
+
+#incidentCount {
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+/* Body diagram */
+
+#map {
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    justify-content: center;
+}
+
+#map svg {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    display: block;
+}
+
+/* ---- LEGEND ---- */
+
+#legend {
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+#legend svg {
+    overflow: visible;
+}
+
+/* ---- TOOLTIP ---- */
+
+#tooltip {
+    position: fixed;
+    pointer-events: none;
+    background: #222;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 13px;
+    opacity: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    white-space: nowrap;
+}
+
+/* ---- RESPONSIVE LAYOUT ---- */
+
+@media (max-width: 750px) {
+
+    .visualization-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .filter-panel {
+        flex: none;
+        width: 100%;
+    }
+
+    .choropleth-display {
+        width: 100%;
+    }
+
+    #map {
+        width: 100%;
+    }
+
+    #map svg {
+        width: 100%;
+        height: auto;
+    }
+}
