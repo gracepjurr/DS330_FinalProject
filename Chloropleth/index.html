@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+
+    <title>Injury Location Choropleth</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>Injuries by Body Location</h2>
+
+    <!-- MAIN VISUALIZATION LAYOUT -->
+    <div class="visualization-container">
+
+        <!-- FILTER PANEL -->
+        <div class="filter-panel">
+
+            <h3>Filters</h3>
+
+            <label>Shark Species:</label>
+            <select id="sharkFilter">
+                <option value="all">All</option>
+            </select>
+
+            <label>Number of Sharks:</label>
+            <select id="numSharksFilter">
+                <option value="all">All</option>
+            </select>
+
+            <label>Victim Gender:</label>
+            <select id="genderFilter">
+                <option value="all">All</option>
+            </select>
+
+            <label>Victim Injury:</label>
+            <select id="injuryFilter">
+                <option value="all">All</option>
+            </select>
+
+            <label>Attack Status:</label>
+            <select id="attackFilter">
+                <option value="all">All</option>
+            </select>
+
+            <label>Victim Activity:</label>
+            <select id="activityFilter">
+                <option value="all">All</option>
+            </select>
+
+            <label>Incident Year:</label>
+            <select id="yearFilter">
+                <option value="all">All</option>
+            </select>
+
+            <button id="resetFilters">Reset Filters</button>
+
+        </div>
+
+        <!-- CHOROPLETH DISPLAY -->
+        <div class="choropleth-display">
+
+            <!-- INCIDENT COUNT -->
+            <p id="incidentCount">Loading incidents...</p>
+
+            <!-- BODY DIAGRAM -->
+            <div id="map"></div>
+
+            <!-- LEGEND -->
+            <div>
+                <h3>Injuries by body location</h3>
+                <div id="legend"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- TOOLTIP -->
+    <div id="tooltip"></div>
+
+    <!-- JAVASCRIPT -->
+    <script src="body_interaction.js"></script>
+
+</body>
+</html>
